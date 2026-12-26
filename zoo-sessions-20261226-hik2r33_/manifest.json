@@ -1,0 +1,1735 @@
+{
+  "01a29435-2b42-7723-9244-4ab8d927b357": {
+    "chain": [
+      "01a29435-2b42-7723-9244-4ab8d927b357",
+      "01a29431-6d5e-75b8-9c09-eb81869ef6b5"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29431-6d5e/child__01a29435-2b42-7723-9244-4ab8d927b357__task_metadata.json": "f54a4c7385d1bd95067431bfc1fad24134b6ec3a09e4f94e0aa92cae4360a3db",
+      "gpt-6-luna__2026-12-20__completed__01a29431-6d5e/child__01a29435-2b42-7723-9244-4ab8d927b357__api_conversation_history.json": "dae66acf045cde7762b26c4e6d66c86d27a88849e7607da4f3c2b40d2fb6e328",
+      "gpt-6-luna__2026-12-20__completed__01a29431-6d5e/child__01a29435-2b42-7723-9244-4ab8d927b357__ui_messages.json": "17a8041dcb6e220eba11dedd51ae536d6e8ae22968b9462af1d870e38f231ce1",
+      "gpt-6-luna__2026-12-20__completed__01a29431-6d5e/child__01a29435-2b42-7723-9244-4ab8d927b357__history_item.json": "b9ecbb56fe3f1a51504f69dc8b5cb24cc5b1b774475502c621b5ccfa45814287"
+    }
+  },
+  "01a29431-6d5e-75b8-9c09-eb81869ef6b5": {
+    "chain": [
+      "01a29431-6d5e-75b8-9c09-eb81869ef6b5"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29431-6d5e/root__01a29431-6d5e-75b8-9c09-eb81869ef6b5__api_conversation_history.json": "87a0deb64df3b4e85ee5aebed9e13933d83faa3c9ea34890b6632586952e72ed",
+      "gpt-6-luna__2026-12-20__completed__01a29431-6d5e/root__01a29431-6d5e-75b8-9c09-eb81869ef6b5__ui_messages.json": "c132b656988caee3195022ea32c2189cb657b0b04b0570f2288f1f3f9911d9c5",
+      "gpt-6-luna__2026-12-20__completed__01a29431-6d5e/root__01a29431-6d5e-75b8-9c09-eb81869ef6b5__history_item.json": "3d2c567d3ee69028ed269a24128c0bb63d7a3c7990146078e59472371dd9bf8f"
+    }
+  },
+  "01a29431-8535-70bd-90dd-208e316c38ae": {
+    "chain": [
+      "01a29431-8535-70bd-90dd-208e316c38ae",
+      "01a29431-6d5e-75b8-9c09-eb81869ef6b5"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29431-6d5e/child__01a29431-8535-70bd-90dd-208e316c38ae__task_metadata.json": "85f26d16f57cab6d126c0bffc5b5e9f039fa3b35978c8c2b83f3a34a8aeda3ce",
+      "gpt-6-luna__2026-12-20__completed__01a29431-6d5e/child__01a29431-8535-70bd-90dd-208e316c38ae__api_conversation_history.json": "5d3657dac31f6595b9f86bbaf233bba2759e50795c43e2d8de002b8b6acd9165",
+      "gpt-6-luna__2026-12-20__completed__01a29431-6d5e/child__01a29431-8535-70bd-90dd-208e316c38ae__ui_messages.json": "4b36187ff00fbac47d845bd92ded6776c8535346cd2ef04140a2cf2ab7ac7be6",
+      "gpt-6-luna__2026-12-20__completed__01a29431-6d5e/child__01a29431-8535-70bd-90dd-208e316c38ae__history_item.json": "9408778c294470f09d8e365d1d89319ba746033f7f7b9c5be1d97a0eb184d539"
+    }
+  },
+  "01a29477-92bb-7722-9405-dcef966037f5": {
+    "chain": [
+      "01a29477-92bb-7722-9405-dcef966037f5",
+      "01a2946d-f14c-75e9-9319-90ea70a97605"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-5.6-luna+gpt-6-luna__2026-12-21__completed__01a2946d-f14c/child__01a29477-92bb-7722-9405-dcef966037f5__task_metadata.json": "b27c072d18c1cc8cc53ebc634f1d3c03884acecec03ac818d00ee2ea2d5f0e9f",
+      "gpt-5.6-luna+gpt-6-luna__2026-12-21__completed__01a2946d-f14c/child__01a29477-92bb-7722-9405-dcef966037f5__api_conversation_history.json": "fa73cf90d062c8baa025a932e3b54b2e9bb5acbdc1a557a9f589e88c12e32cca",
+      "gpt-5.6-luna+gpt-6-luna__2026-12-21__completed__01a2946d-f14c/child__01a29477-92bb-7722-9405-dcef966037f5__ui_messages.json": "b39929a8ec240eafafdce69a533b8966dead933ad9b27c96398f8615fcd9e5b3",
+      "gpt-5.6-luna+gpt-6-luna__2026-12-21__completed__01a2946d-f14c/child__01a29477-92bb-7722-9405-dcef966037f5__history_item.json": "0bbf7178530405e87a17365d8bfc956397e4e5850cdbdc891fcb2b06d038fb40"
+    }
+  },
+  "01a2946d-f14c-75e9-9319-90ea70a97605": {
+    "chain": [
+      "01a2946d-f14c-75e9-9319-90ea70a97605"
+    ],
+    "models": [
+      "gpt-5.6-luna",
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-5.6-luna+gpt-6-luna__2026-12-21__completed__01a2946d-f14c/root__01a2946d-f14c-75e9-9319-90ea70a97605__api_conversation_history.json": "ce82e5d35a0f8403e87ffb11092c7225628c365b6d626f72621ecb9d057bd1af",
+      "gpt-5.6-luna+gpt-6-luna__2026-12-21__completed__01a2946d-f14c/root__01a2946d-f14c-75e9-9319-90ea70a97605__ui_messages.json": "96bef2be1f2a1e891b18ba5d1f0dc93e8fd036d263b29de1b5200e9d8c2ed4a4",
+      "gpt-5.6-luna+gpt-6-luna__2026-12-21__completed__01a2946d-f14c/root__01a2946d-f14c-75e9-9319-90ea70a97605__history_item.json": "cb1818998e63cdfc9f3835d8a8bb35832715e93b766b2c89dfdd2b8395ddebf5"
+    }
+  },
+  "01a29475-8975-7620-9d3f-543887d77f4a": {
+    "chain": [
+      "01a29475-8975-7620-9d3f-543887d77f4a",
+      "01a2946d-f14c-75e9-9319-90ea70a97605"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-5.6-luna+gpt-6-luna__2026-12-21__completed__01a2946d-f14c/child__01a29475-8975-7620-9d3f-543887d77f4a__task_metadata.json": "a47cf4c330a59258d8507381584d128c42f71051304bf058d3eae8e53e77b4ce",
+      "gpt-5.6-luna+gpt-6-luna__2026-12-21__completed__01a2946d-f14c/child__01a29475-8975-7620-9d3f-543887d77f4a__api_conversation_history.json": "f7a26ff85c858c0a751259496a0243923342b09ca46a31a1b40397f7f6144d06",
+      "gpt-5.6-luna+gpt-6-luna__2026-12-21__completed__01a2946d-f14c/child__01a29475-8975-7620-9d3f-543887d77f4a__ui_messages.json": "5687f627fee93a598d90299a6e85e5d03afd577f9cc6184f794565f9dde87992",
+      "gpt-5.6-luna+gpt-6-luna__2026-12-21__completed__01a2946d-f14c/child__01a29475-8975-7620-9d3f-543887d77f4a__history_item.json": "553cfb8c28e07958c9b3f7c3e1c367dd51b3c0f7f27a93817178bfbc037c672d"
+    }
+  },
+  "01a2946e-0ab7-7339-a37a-65866e662578": {
+    "chain": [
+      "01a2946e-0ab7-7339-a37a-65866e662578",
+      "01a2946d-f14c-75e9-9319-90ea70a97605"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-5.6-luna+gpt-6-luna__2026-12-21__completed__01a2946d-f14c/child__01a2946e-0ab7-7339-a37a-65866e662578__task_metadata.json": "59bb75a4693400bfeadd9c292fcaaf51244cde681b8b99741a52242226bb34ad",
+      "gpt-5.6-luna+gpt-6-luna__2026-12-21__completed__01a2946d-f14c/child__01a2946e-0ab7-7339-a37a-65866e662578__api_conversation_history.json": "89844297b7fd2e4923409a1dcc9611883c5e47b6489b1af64e840e587476a15c",
+      "gpt-5.6-luna+gpt-6-luna__2026-12-21__completed__01a2946d-f14c/child__01a2946e-0ab7-7339-a37a-65866e662578__ui_messages.json": "bb872250d301b3c05b830971d84c93a9d10d6ce0492b30f84209866484d969d6",
+      "gpt-5.6-luna+gpt-6-luna__2026-12-21__completed__01a2946d-f14c/child__01a2946e-0ab7-7339-a37a-65866e662578__history_item.json": "3237d6c7846dc5582b447b3118106450796e8b1d0d5d1a0d9580114f304326ea"
+    }
+  },
+  "01a29473-8136-73ca-8498-eb5e94a5dd3f": {
+    "chain": [
+      "01a29473-8136-73ca-8498-eb5e94a5dd3f",
+      "01a2946d-f14c-75e9-9319-90ea70a97605"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-5.6-luna+gpt-6-luna__2026-12-21__completed__01a2946d-f14c/child__01a29473-8136-73ca-8498-eb5e94a5dd3f__task_metadata.json": "c02c29644a93a47f7cddddf8e02ec927bd18db5a945937a2b1b669f7529def3d",
+      "gpt-5.6-luna+gpt-6-luna__2026-12-21__completed__01a2946d-f14c/child__01a29473-8136-73ca-8498-eb5e94a5dd3f__api_conversation_history.json": "65a66b0be5abfeb2b7bba6c56d275cf669e06fe45c82ce7a00d0a316ac5db155",
+      "gpt-5.6-luna+gpt-6-luna__2026-12-21__completed__01a2946d-f14c/child__01a29473-8136-73ca-8498-eb5e94a5dd3f__ui_messages.json": "eea3ffdb23548f3946aba3a87551f8c573a1ccee58b7ded625fc2c7cb5f78a1f",
+      "gpt-5.6-luna+gpt-6-luna__2026-12-21__completed__01a2946d-f14c/child__01a29473-8136-73ca-8498-eb5e94a5dd3f__history_item.json": "7e8559aac646bb8e91405977ff189782dd1681e387b9e02700b8f444cb68eaac"
+    }
+  },
+  "01a2b230-4817-77a9-9b5e-0170bce8bf6b": {
+    "chain": [
+      "01a2b230-4817-77a9-9b5e-0170bce8bf6b",
+      "01a2b230-1206-7458-9cf8-43eccc1b84ad"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__completed__01a2b230-1206/child__01a2b230-4817-77a9-9b5e-0170bce8bf6b__task_metadata.json": "89308142d11c25d45fc98ea420f1cf487185d89ae10478bda31b8de58f1f2bb9",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b230-1206/child__01a2b230-4817-77a9-9b5e-0170bce8bf6b__api_conversation_history.json": "e28424f3bceba99e170b438b484bb540bfafb03deca480b1fb1f34c1af36d585",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b230-1206/child__01a2b230-4817-77a9-9b5e-0170bce8bf6b__ui_messages.json": "aa08632b0b2bfeee1acf2b0b0d93072944ddfaba9e63de9ea586bab35241903d",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b230-1206/child__01a2b230-4817-77a9-9b5e-0170bce8bf6b__history_item.json": "ea63464f7bb8745e01d85b20080783b64fd8bf3b9f326e0411388fa1b1b29a26"
+    }
+  },
+  "01a2b242-c573-73b4-a396-c918efb101bd": {
+    "chain": [
+      "01a2b242-c573-73b4-a396-c918efb101bd",
+      "01a2b230-1206-7458-9cf8-43eccc1b84ad"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__completed__01a2b230-1206/child__01a2b242-c573-73b4-a396-c918efb101bd__task_metadata.json": "6683ab1fe239c85e1fce7c5b3dd0d3302b61bfab0158cba8e8a0a50604222edf",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b230-1206/child__01a2b242-c573-73b4-a396-c918efb101bd__api_conversation_history.json": "4978ec905b7a5c574c6ececf2cacb8fc3666b135b07ef51c3206fa7024afe718",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b230-1206/child__01a2b242-c573-73b4-a396-c918efb101bd__ui_messages.json": "916121424fb52d5db7b068cff5cefa17f572553de92d5e1002bba35be70a56c5",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b230-1206/child__01a2b242-c573-73b4-a396-c918efb101bd__history_item.json": "39f380067e972f8f74fdb0b8083c4305af4972c362da00db060a9954a03b476d"
+    }
+  },
+  "01a2b230-1206-7458-9cf8-43eccc1b84ad": {
+    "chain": [
+      "01a2b230-1206-7458-9cf8-43eccc1b84ad"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__completed__01a2b230-1206/root__01a2b230-1206-7458-9cf8-43eccc1b84ad__api_conversation_history.json": "7a3bbec467d8a78cb670ce18870df3199915d7042f1f680dc4e5e5d583d636ec",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b230-1206/root__01a2b230-1206-7458-9cf8-43eccc1b84ad__ui_messages.json": "086f0f4560880264a45acfa9682f662d0201aa6fc6a2be0e9b3447c2be363b0e",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b230-1206/root__01a2b230-1206-7458-9cf8-43eccc1b84ad__history_item.json": "4a0b731b7fc11cf33307d3519dfacca01ba0575e9079677cfb38e645a7c7e5d1"
+    }
+  },
+  "01a2b258-9142-72f6-9c9c-f8c882643b98": {
+    "chain": [
+      "01a2b258-9142-72f6-9c9c-f8c882643b98",
+      "01a2b230-1206-7458-9cf8-43eccc1b84ad"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__completed__01a2b230-1206/child__01a2b258-9142-72f6-9c9c-f8c882643b98__api_conversation_history.json": "a1239fb500d6bb649888b7e8f114bce29a9846dbdc48867c9526678bef94d468",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b230-1206/child__01a2b258-9142-72f6-9c9c-f8c882643b98__ui_messages.json": "fd68d38b97a91acb8f78c65f1fd264d777ed67d479fc8a9a9aca4bb39c33212a",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b230-1206/child__01a2b258-9142-72f6-9c9c-f8c882643b98__history_item.json": "50ca1cf84405c55ae2d9846a122f894ff3800d2dbd735dee203ca49b34b7bd4a"
+    }
+  },
+  "01a2942b-eeba-769b-bdb0-a70678f1c444": {
+    "chain": [
+      "01a2942b-eeba-769b-bdb0-a70678f1c444",
+      "01a29423-268c-7389-89ac-6440cf8feb00"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29423-268c/child__01a2942b-eeba-769b-bdb0-a70678f1c444__task_metadata.json": "298c7cb1d35f4c2bc510798d1799e54851ea8cff5e850056c784de848a64dc4c",
+      "gpt-6-luna__2026-12-20__completed__01a29423-268c/child__01a2942b-eeba-769b-bdb0-a70678f1c444__api_conversation_history.json": "8716022455160751495e46ad425704b95af781d237f678a82ce8af3b0824c919",
+      "gpt-6-luna__2026-12-20__completed__01a29423-268c/child__01a2942b-eeba-769b-bdb0-a70678f1c444__ui_messages.json": "d0e3f07746721f51864b9d825d136319c9f07b67cac1d977b0ef5d690a4b38ca",
+      "gpt-6-luna__2026-12-20__completed__01a29423-268c/child__01a2942b-eeba-769b-bdb0-a70678f1c444__history_item.json": "f0505d96e0da9d5739ceb7fe86669e585822aed0d5ccf60ac0f568f9007e713d"
+    }
+  },
+  "01a29428-60bb-74ec-b0a9-e993a7d74824": {
+    "chain": [
+      "01a29428-60bb-74ec-b0a9-e993a7d74824",
+      "01a29423-268c-7389-89ac-6440cf8feb00"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29423-268c/child__01a29428-60bb-74ec-b0a9-e993a7d74824__task_metadata.json": "2f36c51bc506ac20d6ea554a87ee8a7b8e2d853d8ea17731f36ea7cbc66c22e5",
+      "gpt-6-luna__2026-12-20__completed__01a29423-268c/child__01a29428-60bb-74ec-b0a9-e993a7d74824__api_conversation_history.json": "d9c722e0659f28500829467e9cc5204a1b1b8480f2a3a2dcebbfbc56c46cced2",
+      "gpt-6-luna__2026-12-20__completed__01a29423-268c/child__01a29428-60bb-74ec-b0a9-e993a7d74824__ui_messages.json": "70e48e765fd5cdaffb71459544c0b3ce48e2b4db6760d7420f59d02a9b946446",
+      "gpt-6-luna__2026-12-20__completed__01a29423-268c/child__01a29428-60bb-74ec-b0a9-e993a7d74824__history_item.json": "5aa6027b37d527ab6f8ee25d28c62f0c1e5a68faa8492d3de7d4070e469514fd"
+    }
+  },
+  "01a2942e-c5f8-77fb-81a8-bde39ae31906": {
+    "chain": [
+      "01a2942e-c5f8-77fb-81a8-bde39ae31906",
+      "01a29423-268c-7389-89ac-6440cf8feb00"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29423-268c/child__01a2942e-c5f8-77fb-81a8-bde39ae31906__task_metadata.json": "c32d837df323b8a05d4baced2c162c5491d90a02ba627fc228e58e5095cae5bd",
+      "gpt-6-luna__2026-12-20__completed__01a29423-268c/child__01a2942e-c5f8-77fb-81a8-bde39ae31906__api_conversation_history.json": "8506b4e5c02efbd44dffd8a64c6efae40a3824317c0f723f63b67557488211c5",
+      "gpt-6-luna__2026-12-20__completed__01a29423-268c/child__01a2942e-c5f8-77fb-81a8-bde39ae31906__ui_messages.json": "a7c479654843002e733c6b1ac862acc91a7fa91436fbefb9b5274504bdd28c43",
+      "gpt-6-luna__2026-12-20__completed__01a29423-268c/child__01a2942e-c5f8-77fb-81a8-bde39ae31906__history_item.json": "21e49aed9e8980d4e580ad4cde2b30e2fff48371f80221764a12727d1b228f92"
+    }
+  },
+  "01a29423-4084-717d-a6b8-024428a42dc8": {
+    "chain": [
+      "01a29423-4084-717d-a6b8-024428a42dc8",
+      "01a29423-268c-7389-89ac-6440cf8feb00"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29423-268c/child__01a29423-4084-717d-a6b8-024428a42dc8__api_conversation_history.json": "e2f2bb4a95e6760288471b9ae8fda7a188cfbf8ebfd2bf75fd71c25f98338ea8",
+      "gpt-6-luna__2026-12-20__completed__01a29423-268c/child__01a29423-4084-717d-a6b8-024428a42dc8__ui_messages.json": "4bd90d0113b4d630fc76178aef0de69e092f228b5665e8feac3f0b933afef6a0",
+      "gpt-6-luna__2026-12-20__completed__01a29423-268c/child__01a29423-4084-717d-a6b8-024428a42dc8__history_item.json": "5c2ef30c8d1205c372554a1be813371f1c7ee36cbc15767063758c005322eb08"
+    }
+  },
+  "01a29423-268c-7389-89ac-6440cf8feb00": {
+    "chain": [
+      "01a29423-268c-7389-89ac-6440cf8feb00"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29423-268c/root__01a29423-268c-7389-89ac-6440cf8feb00__api_conversation_history.json": "b9648ab32216bfc42795706b71475ddf79feecd560dcc4b9c7d57c5686946c33",
+      "gpt-6-luna__2026-12-20__completed__01a29423-268c/root__01a29423-268c-7389-89ac-6440cf8feb00__ui_messages.json": "6adb60a6cae8741317b0273d87b2c35ce51776cf3b26c71a6a29a96ce700b0d0",
+      "gpt-6-luna__2026-12-20__completed__01a29423-268c/root__01a29423-268c-7389-89ac-6440cf8feb00__history_item.json": "0bff879371d0e6b14b262fc17007f6ce75aab10b733457d394f2f10b95129ef0"
+    }
+  },
+  "01a2945a-b5c9-736e-8db1-f22d1279197e": {
+    "chain": [
+      "01a2945a-b5c9-736e-8db1-f22d1279197e",
+      "01a2945a-7e5a-715d-b456-13ca7e9fb5fd"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a2945a-7e5a/child__01a2945a-b5c9-736e-8db1-f22d1279197e__api_conversation_history.json": "8a90e27c9504ffe47e7ca2d6b6f140b53596700b98f5b37d0acdb37ac8dab000",
+      "gpt-6-luna__2026-12-20__completed__01a2945a-7e5a/child__01a2945a-b5c9-736e-8db1-f22d1279197e__ui_messages.json": "35e4fb1cd43224928fb8b1ab3fd037ea25aa7d57b71fa0b749335d3c83c500d4",
+      "gpt-6-luna__2026-12-20__completed__01a2945a-7e5a/child__01a2945a-b5c9-736e-8db1-f22d1279197e__history_item.json": "6845ceb0e3668dce10d4b8361d09cd626c3f818a59b60aa220d66dd8b5473e7c"
+    }
+  },
+  "01a2945d-1c07-743f-a27e-4bda6d7ef565": {
+    "chain": [
+      "01a2945d-1c07-743f-a27e-4bda6d7ef565",
+      "01a2945a-7e5a-715d-b456-13ca7e9fb5fd"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a2945a-7e5a/child__01a2945d-1c07-743f-a27e-4bda6d7ef565__task_metadata.json": "1b41bfa8889f5a44c87e94769c529921358621b2e87332f37ce67f204caf8115",
+      "gpt-6-luna__2026-12-20__completed__01a2945a-7e5a/child__01a2945d-1c07-743f-a27e-4bda6d7ef565__api_conversation_history.json": "38f2ca6b3e303d5f5f48719e276e4bae05667c4cc167fe729b972d6d814c07c6",
+      "gpt-6-luna__2026-12-20__completed__01a2945a-7e5a/child__01a2945d-1c07-743f-a27e-4bda6d7ef565__ui_messages.json": "83abf0a0f0e69492a2b77c0177b748155a8437a7c474a7c6c6467ef2855b8c24",
+      "gpt-6-luna__2026-12-20__completed__01a2945a-7e5a/child__01a2945d-1c07-743f-a27e-4bda6d7ef565__history_item.json": "ea584ca98b6e9434e98a89f61fa97a11dfd1c84cd81e1aa3f683136b789fd3d8"
+    }
+  },
+  "01a2945a-7e5a-715d-b456-13ca7e9fb5fd": {
+    "chain": [
+      "01a2945a-7e5a-715d-b456-13ca7e9fb5fd"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a2945a-7e5a/root__01a2945a-7e5a-715d-b456-13ca7e9fb5fd__api_conversation_history.json": "15e4d11534eeaddf1d3b8654582aeb1778d3625c3d7734eeacf43ef4dfacbb08",
+      "gpt-6-luna__2026-12-20__completed__01a2945a-7e5a/root__01a2945a-7e5a-715d-b456-13ca7e9fb5fd__ui_messages.json": "66b38fe55137d28cea82272e35849b2d5e3b428db148d76d65617165de74f69d",
+      "gpt-6-luna__2026-12-20__completed__01a2945a-7e5a/root__01a2945a-7e5a-715d-b456-13ca7e9fb5fd__history_item.json": "8876601e2ef1eb2ac9cc516fda518093a9f9f5a16084398c005ff4692a417f36"
+    }
+  },
+  "01a2b15b-3b94-709f-afb9-6b37f0655d7f": {
+    "chain": [
+      "01a2b15b-3b94-709f-afb9-6b37f0655d7f"
+    ],
+    "models": [
+      "gpt-5.6-sol"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-5.6-sol__2026-12-26__unknown__01a2b15b-3b94/root__01a2b15b-3b94-709f-afb9-6b37f0655d7f__api_conversation_history.json": "387b9db6a1a4b87289a2aa65663e9cd6dd36793cda4fe25cdcaf615a7a775b88",
+      "gpt-5.6-sol__2026-12-26__unknown__01a2b15b-3b94/root__01a2b15b-3b94-709f-afb9-6b37f0655d7f__ui_messages.json": "b14f6aec3500143e6e47026ab8667da6f30b5386eae68268e57b12f11ef80603",
+      "gpt-5.6-sol__2026-12-26__unknown__01a2b15b-3b94/root__01a2b15b-3b94-709f-afb9-6b37f0655d7f__history_item.json": "8148be422ed3ed7762f1b123f4adc6c31ee4203f992ca88e429aa75a7cf12c33"
+    }
+  },
+  "01a2b2bb-7bd3-7635-aef1-b8ebaa22e1ca": {
+    "chain": [
+      "01a2b2bb-7bd3-7635-aef1-b8ebaa22e1ca",
+      "01a2b2a0-2bf2-7148-9df7-a4136aaf2b68"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2a0-2bf2/child__01a2b2bb-7bd3-7635-aef1-b8ebaa22e1ca__task_metadata.json": "61bd1f5f27330dda5b6e728a92799b11441bce6484e0c318cb6c82d821b3dc3c",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2a0-2bf2/child__01a2b2bb-7bd3-7635-aef1-b8ebaa22e1ca__api_conversation_history.json": "9accd598bd400d63e327114741438208ce495ab545c5298860fa987d6b729c40",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2a0-2bf2/child__01a2b2bb-7bd3-7635-aef1-b8ebaa22e1ca__ui_messages.json": "8e9efc84528e6c6112ed84c0876b7b9361e4b5cac85a2c7f4ccc965932bedeaa",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2a0-2bf2/child__01a2b2bb-7bd3-7635-aef1-b8ebaa22e1ca__history_item.json": "44bbf73fd5f227d861fbdd85051cc6290508c3c190c4ad1e9c47f3e6934f8f39"
+    }
+  },
+  "01a2b2a0-2bf2-7148-9df7-a4136aaf2b68": {
+    "chain": [
+      "01a2b2a0-2bf2-7148-9df7-a4136aaf2b68"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2a0-2bf2/root__01a2b2a0-2bf2-7148-9df7-a4136aaf2b68__api_conversation_history.json": "90b8aafdbf8a2fa52616ebd997561883c95631c131f358a378147cd4f6dbafcc",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2a0-2bf2/root__01a2b2a0-2bf2-7148-9df7-a4136aaf2b68__ui_messages.json": "e246e63473005e8051d777d62577d35e827aced69589ab590db082c8b78cda4f",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2a0-2bf2/root__01a2b2a0-2bf2-7148-9df7-a4136aaf2b68__history_item.json": "c117fcb85c4a7db1df6164a34107c184d07dfeaa7e590019c3ee81f06df9a016"
+    }
+  },
+  "01a2b2a0-6272-7698-8f7b-120923017ef5": {
+    "chain": [
+      "01a2b2a0-6272-7698-8f7b-120923017ef5",
+      "01a2b2a0-2bf2-7148-9df7-a4136aaf2b68"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2a0-2bf2/child__01a2b2a0-6272-7698-8f7b-120923017ef5__task_metadata.json": "9753fad6357ba1c7989f1583270d1c1962f88f10a2219c8b8bf18abf3bd89c18",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2a0-2bf2/child__01a2b2a0-6272-7698-8f7b-120923017ef5__api_conversation_history.json": "7798899a5ac7ee528608a56a8ccf9fecb0344cf2bf4e96b11c91d192503119d3",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2a0-2bf2/child__01a2b2a0-6272-7698-8f7b-120923017ef5__ui_messages.json": "ffd0f574faa3b05cba6d593905b5d59db438d36ee86d215129a4cb8b44d0f51e",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2a0-2bf2/child__01a2b2a0-6272-7698-8f7b-120923017ef5__history_item.json": "edeb0a2e5be8c88f8e1e5e44a5d8b09ce2fdd7faed92e9fba40cd6bd6e6e6b0a"
+    }
+  },
+  "01a293fa-ba51-7104-9a27-3e1a351ca1ee": {
+    "chain": [
+      "01a293fa-ba51-7104-9a27-3e1a351ca1ee",
+      "01a293fa-9fa0-71be-bc91-1bfbb8b78899"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a293fa-9fa0/child__01a293fa-ba51-7104-9a27-3e1a351ca1ee__api_conversation_history.json": "6aa649563d3871185482913f991dbeae7ed074270f417976b39ca2ba927765b2",
+      "gpt-6-luna__2026-12-20__completed__01a293fa-9fa0/child__01a293fa-ba51-7104-9a27-3e1a351ca1ee__ui_messages.json": "2184c7c8d3e98c7dc84133a7a1817db3e1169fc4eaa74bee6970f1f49b31299d",
+      "gpt-6-luna__2026-12-20__completed__01a293fa-9fa0/child__01a293fa-ba51-7104-9a27-3e1a351ca1ee__history_item.json": "23d135871c80c1ec3072b1bce978f0afb96c4c8c73e42a7702228e0129582866"
+    }
+  },
+  "01a293fb-5750-7669-bdfa-75ca9d2e6c8d": {
+    "chain": [
+      "01a293fb-5750-7669-bdfa-75ca9d2e6c8d",
+      "01a293fa-9fa0-71be-bc91-1bfbb8b78899"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a293fa-9fa0/child__01a293fb-5750-7669-bdfa-75ca9d2e6c8d__api_conversation_history.json": "89d0d99dd56239ab3c71e1477033cbbdd11158a78436005f36e34c7db01c9f9a",
+      "gpt-6-luna__2026-12-20__completed__01a293fa-9fa0/child__01a293fb-5750-7669-bdfa-75ca9d2e6c8d__ui_messages.json": "72706303cbb5aede8a7187971199743aa9810bb99f70d44f12a5050151e5deab",
+      "gpt-6-luna__2026-12-20__completed__01a293fa-9fa0/child__01a293fb-5750-7669-bdfa-75ca9d2e6c8d__history_item.json": "408a5d6028e74d31cc1134383164e619b02eb9336e9956ce87052cef78e4a525"
+    }
+  },
+  "01a29402-c6cf-77ec-bba8-c9ce699a44aa": {
+    "chain": [
+      "01a29402-c6cf-77ec-bba8-c9ce699a44aa",
+      "01a293fa-9fa0-71be-bc91-1bfbb8b78899"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a293fa-9fa0/child__01a29402-c6cf-77ec-bba8-c9ce699a44aa__task_metadata.json": "03a3a505125931bdc8fb3ad584397a6f11ab1901ff334555cb8c1685adf1cc0a",
+      "gpt-6-luna__2026-12-20__completed__01a293fa-9fa0/child__01a29402-c6cf-77ec-bba8-c9ce699a44aa__api_conversation_history.json": "293e36e1f87f899499539be1ed76313c36c6a7f38dc5ae7a5edd1df2a5469fa6",
+      "gpt-6-luna__2026-12-20__completed__01a293fa-9fa0/child__01a29402-c6cf-77ec-bba8-c9ce699a44aa__ui_messages.json": "8b4cc6a29d128272bb5f0bf82c0417ffbb184054f1d60e85ea1aa3e82d532396",
+      "gpt-6-luna__2026-12-20__completed__01a293fa-9fa0/child__01a29402-c6cf-77ec-bba8-c9ce699a44aa__history_item.json": "c6a9474d60519beca4092e7ea0307f875308da723deee6f6012d9d79941d1847"
+    }
+  },
+  "01a293fa-9fa0-71be-bc91-1bfbb8b78899": {
+    "chain": [
+      "01a293fa-9fa0-71be-bc91-1bfbb8b78899"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a293fa-9fa0/root__01a293fa-9fa0-71be-bc91-1bfbb8b78899__api_conversation_history.json": "f1a40b5c6f52a47d07e860eb9da6d746923e80813e18438b8c72dbb52e1205f8",
+      "gpt-6-luna__2026-12-20__completed__01a293fa-9fa0/root__01a293fa-9fa0-71be-bc91-1bfbb8b78899__ui_messages.json": "554165ab90363d88e63e1a91df2e121090f5e5758b772969a7bba90ea1587cde",
+      "gpt-6-luna__2026-12-20__completed__01a293fa-9fa0/root__01a293fa-9fa0-71be-bc91-1bfbb8b78899__history_item.json": "d3e5b6afba5b7de3790aa8f923033e4e2f5ad8b12dccd7afe9267a69fed01bcb"
+    }
+  },
+  "01a2940c-b415-70dd-9124-8b71b783eeee": {
+    "chain": [
+      "01a2940c-b415-70dd-9124-8b71b783eeee",
+      "01a29408-408d-7117-a897-d8810e592789"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29408-408d/child__01a2940c-b415-70dd-9124-8b71b783eeee__task_metadata.json": "3cde0588dad159b1e8036e806058a740abc81c1832591f48906c208514e63846",
+      "gpt-6-luna__2026-12-20__completed__01a29408-408d/child__01a2940c-b415-70dd-9124-8b71b783eeee__api_conversation_history.json": "21c88e69fa9a47f80078f9d95375748e3e9610ba331cc570a789b7a5e295aff8",
+      "gpt-6-luna__2026-12-20__completed__01a29408-408d/child__01a2940c-b415-70dd-9124-8b71b783eeee__ui_messages.json": "6c0d52f113ea6f4196a49c8372dbed33de3ae00754857bf9cdfba1e3e9a01da8",
+      "gpt-6-luna__2026-12-20__completed__01a29408-408d/child__01a2940c-b415-70dd-9124-8b71b783eeee__history_item.json": "9d5d45b93e7f66bd905d8f78e157a20aaa54e218ea59b8bdcb44f7991c4190da"
+    }
+  },
+  "01a29408-a939-75f8-93fa-0c2cbba7ec94": {
+    "chain": [
+      "01a29408-a939-75f8-93fa-0c2cbba7ec94",
+      "01a29408-408d-7117-a897-d8810e592789"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29408-408d/child__01a29408-a939-75f8-93fa-0c2cbba7ec94__task_metadata.json": "b02a395ee1b27869727cc6a13b46d8136e9e5f63769b042e11fc5f5e073824b2",
+      "gpt-6-luna__2026-12-20__completed__01a29408-408d/child__01a29408-a939-75f8-93fa-0c2cbba7ec94__api_conversation_history.json": "b42d599d661bca05131bbaa60e02ec8d4bbba0b52f27d149ab1f17f547858fc5",
+      "gpt-6-luna__2026-12-20__completed__01a29408-408d/child__01a29408-a939-75f8-93fa-0c2cbba7ec94__ui_messages.json": "897f68da66fe65da21c3c16dd1bfb3e3f491621e03c16123de3b20259d42c380",
+      "gpt-6-luna__2026-12-20__completed__01a29408-408d/child__01a29408-a939-75f8-93fa-0c2cbba7ec94__history_item.json": "5a134c019cbd864b4f9c5382d87a9e78bfc13092237e20bb11f5b72d80d78139"
+    }
+  },
+  "01a29408-408d-7117-a897-d8810e592789": {
+    "chain": [
+      "01a29408-408d-7117-a897-d8810e592789"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29408-408d/root__01a29408-408d-7117-a897-d8810e592789__api_conversation_history.json": "3710946f4ad59d4dba9c7e17145d1b47a5c09e74a48950262eb487203361d85c",
+      "gpt-6-luna__2026-12-20__completed__01a29408-408d/root__01a29408-408d-7117-a897-d8810e592789__ui_messages.json": "cd98554dd8601c2c3b73537c54ce986498bb7346870aeb1aa3b938356b09af5b",
+      "gpt-6-luna__2026-12-20__completed__01a29408-408d/root__01a29408-408d-7117-a897-d8810e592789__history_item.json": "17b47541bff59682c414753957746d66b1ae5f3b8497984e6e1b9cea84fe7511"
+    }
+  },
+  "01a2b276-364f-71b5-bd10-bcaef9ccfa61": {
+    "chain": [
+      "01a2b276-364f-71b5-bd10-bcaef9ccfa61"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b276-364f/root__01a2b276-364f-71b5-bd10-bcaef9ccfa61__api_conversation_history.json": "83a4334ece4f773a6cae6981bd0f7954d765d4d8b47e9a3fff368e9f8be68d0a",
+      "gpt-6-luna__2026-12-26__completed__01a2b276-364f/root__01a2b276-364f-71b5-bd10-bcaef9ccfa61__ui_messages.json": "07b5da61fed5973a763e833c5dcf86b790a8d72790e53d67164c1e8e41bf7758",
+      "gpt-6-luna__2026-12-26__completed__01a2b276-364f/root__01a2b276-364f-71b5-bd10-bcaef9ccfa61__history_item.json": "2e8bf6edc6d06efd1c3e47d34be5a776711e74a10a4ba26974dbb3c61d48bbaa"
+    }
+  },
+  "01a2b276-6809-7547-8630-9c54edd0b6df": {
+    "chain": [
+      "01a2b276-6809-7547-8630-9c54edd0b6df",
+      "01a2b276-364f-71b5-bd10-bcaef9ccfa61"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b276-364f/child__01a2b276-6809-7547-8630-9c54edd0b6df__api_conversation_history.json": "204b74a83aac8482c730a0d5145380bf2a1d7235f4ec72b92e4553aead79d3ba",
+      "gpt-6-luna__2026-12-26__completed__01a2b276-364f/child__01a2b276-6809-7547-8630-9c54edd0b6df__ui_messages.json": "e18e46b3eee47472a35acb6625a8ad4aad4b6e0f6d6693e60aeaac0a2a8db941",
+      "gpt-6-luna__2026-12-26__completed__01a2b276-364f/child__01a2b276-6809-7547-8630-9c54edd0b6df__history_item.json": "ddd291d16e444b17c1e6bba0a19ff809d51abc129a493b25604fb96282611cbb"
+    }
+  },
+  "01a2b27a-a476-71af-920e-0b5eccea09f5": {
+    "chain": [
+      "01a2b27a-a476-71af-920e-0b5eccea09f5",
+      "01a2b276-364f-71b5-bd10-bcaef9ccfa61"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b276-364f/child__01a2b27a-a476-71af-920e-0b5eccea09f5__api_conversation_history.json": "111a71c8e38d3b1203b9ef6c9d074ded1926907e7d7e6fb096f09474c209d80b",
+      "gpt-6-luna__2026-12-26__completed__01a2b276-364f/child__01a2b27a-a476-71af-920e-0b5eccea09f5__ui_messages.json": "8d20767b35a8ae3e0d5e247716745da86f741c256c3ff79ad1322cc785449ce4",
+      "gpt-6-luna__2026-12-26__completed__01a2b276-364f/child__01a2b27a-a476-71af-920e-0b5eccea09f5__history_item.json": "cc7b3e2bd854d17f11d613765938786162be0ec2e546d59770491043fda36eb9"
+    }
+  },
+  "01a2b27c-7e9a-750e-a664-2b8c0553b8ea": {
+    "chain": [
+      "01a2b27c-7e9a-750e-a664-2b8c0553b8ea"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b27c-7e9a/root__01a2b27c-7e9a-750e-a664-2b8c0553b8ea__api_conversation_history.json": "f501b451b4be0776adf9c68665ab15296c860e6e82b4447736f417baa5fc73a5",
+      "gpt-6-luna__2026-12-26__completed__01a2b27c-7e9a/root__01a2b27c-7e9a-750e-a664-2b8c0553b8ea__ui_messages.json": "edfd3bd11edb406d1c22159e84e9e827f69acc7b2aa0b264e1aee95a221a5156",
+      "gpt-6-luna__2026-12-26__completed__01a2b27c-7e9a/root__01a2b27c-7e9a-750e-a664-2b8c0553b8ea__history_item.json": "02001732c6604142720a6eec17093cdb2ee7c8790e95241debde5a28e96d7a7c"
+    }
+  },
+  "01a2b27d-3088-779d-ae63-7812cfdacca3": {
+    "chain": [
+      "01a2b27d-3088-779d-ae63-7812cfdacca3",
+      "01a2b27c-7e9a-750e-a664-2b8c0553b8ea"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b27c-7e9a/child__01a2b27d-3088-779d-ae63-7812cfdacca3__task_metadata.json": "a58aa2c5ac9ed64b54deda46cbae3fdc9f1ff1e8c85431070efdb88474b24848",
+      "gpt-6-luna__2026-12-26__completed__01a2b27c-7e9a/child__01a2b27d-3088-779d-ae63-7812cfdacca3__api_conversation_history.json": "6e59252893d5f668f99ca6c53c150e838afb68a585822da5efb7eba9addd1beb",
+      "gpt-6-luna__2026-12-26__completed__01a2b27c-7e9a/child__01a2b27d-3088-779d-ae63-7812cfdacca3__ui_messages.json": "2290f90e056150f0800f539b68a761a9360d9b3863622c3c86f77a8d95e05340",
+      "gpt-6-luna__2026-12-26__completed__01a2b27c-7e9a/child__01a2b27d-3088-779d-ae63-7812cfdacca3__history_item.json": "990c03661932cac509a945d395f8b7b0ebd6a92dd66d1d6fb81d62aa7f071940"
+    }
+  },
+  "01a2b285-f9e6-7604-aeb8-f81ce116c296": {
+    "chain": [
+      "01a2b285-f9e6-7604-aeb8-f81ce116c296",
+      "01a2b27c-7e9a-750e-a664-2b8c0553b8ea"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b27c-7e9a/child__01a2b285-f9e6-7604-aeb8-f81ce116c296__task_metadata.json": "7b8ab989e19ad6590d86d49c111028c6b50393928a117169e72cbba60dad4099",
+      "gpt-6-luna__2026-12-26__completed__01a2b27c-7e9a/child__01a2b285-f9e6-7604-aeb8-f81ce116c296__api_conversation_history.json": "b617818a1d36eee6e8a542caac4dce0106112dfdc856c33536f9d8d50940f420",
+      "gpt-6-luna__2026-12-26__completed__01a2b27c-7e9a/child__01a2b285-f9e6-7604-aeb8-f81ce116c296__ui_messages.json": "f0000b31a05af34b7d0ba91cf17e82b9b24e9acc833e1db341f56bd24bdd29cb",
+      "gpt-6-luna__2026-12-26__completed__01a2b27c-7e9a/child__01a2b285-f9e6-7604-aeb8-f81ce116c296__history_item.json": "095ec37e8490c1414009dd2382251f5c50101adf9279d649611304c91fd51d24"
+    }
+  },
+  "01a2b125-6a3c-779e-8e80-fd0b9c6c716d": {
+    "chain": [
+      "01a2b125-6a3c-779e-8e80-fd0b9c6c716d",
+      "01a2b125-4891-77fe-bc14-bd4914bd6948"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b125-4891/child__01a2b125-6a3c-779e-8e80-fd0b9c6c716d__task_metadata.json": "44d6c37749469bf6544cb04e759c5bcad9f161c710c0b84928a023925f9bddd0",
+      "gpt-6-luna__2026-12-26__completed__01a2b125-4891/child__01a2b125-6a3c-779e-8e80-fd0b9c6c716d__api_conversation_history.json": "872fb84d73c87c1c9eda731722da2425a4d877e7c5d644f7fe02b548e0e750b3",
+      "gpt-6-luna__2026-12-26__completed__01a2b125-4891/child__01a2b125-6a3c-779e-8e80-fd0b9c6c716d__ui_messages.json": "11132f424a12ab9d820ee38e546afb01be08343ab06a707428b4e9298c278c03",
+      "gpt-6-luna__2026-12-26__completed__01a2b125-4891/child__01a2b125-6a3c-779e-8e80-fd0b9c6c716d__history_item.json": "237412b9e76ce66f8fd3d641c9a598034afdf05ea909eb3ceb61caca17cf2236"
+    }
+  },
+  "01a2b12a-379e-772c-be12-9a137b0ecc19": {
+    "chain": [
+      "01a2b12a-379e-772c-be12-9a137b0ecc19",
+      "01a2b125-4891-77fe-bc14-bd4914bd6948"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b125-4891/child__01a2b12a-379e-772c-be12-9a137b0ecc19__task_metadata.json": "3aea3dfbe96f678e31144821f52bed2ba772836ac1a17d28d7ea88a99598abb4",
+      "gpt-6-luna__2026-12-26__completed__01a2b125-4891/child__01a2b12a-379e-772c-be12-9a137b0ecc19__api_conversation_history.json": "ddf179be10b83da1ebba7e42d2f800cb70d233bdf1bf811def601c0094abb7ef",
+      "gpt-6-luna__2026-12-26__completed__01a2b125-4891/child__01a2b12a-379e-772c-be12-9a137b0ecc19__ui_messages.json": "e7e4c5df04b42b774885a4734726d029c1af607323815282da087d4df689625e",
+      "gpt-6-luna__2026-12-26__completed__01a2b125-4891/child__01a2b12a-379e-772c-be12-9a137b0ecc19__history_item.json": "ce9afbac44a54e1e3b90667f86f9a647b58342c7b045745d11d6cc700e7624c0"
+    }
+  },
+  "01a2b125-4891-77fe-bc14-bd4914bd6948": {
+    "chain": [
+      "01a2b125-4891-77fe-bc14-bd4914bd6948"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b125-4891/root__01a2b125-4891-77fe-bc14-bd4914bd6948__task_metadata.json": "ca14b698fdbc32ba4130d2e2fb0429014cb9689c08b7fe636d46585755afce89",
+      "gpt-6-luna__2026-12-26__completed__01a2b125-4891/root__01a2b125-4891-77fe-bc14-bd4914bd6948__api_conversation_history.json": "8c9f2754c80643c7f5c7e361c989175a4ac49bdd477d3d6ab97c0f9375336952",
+      "gpt-6-luna__2026-12-26__completed__01a2b125-4891/root__01a2b125-4891-77fe-bc14-bd4914bd6948__ui_messages.json": "6c75ed415772dde7a7011686575b723ce21adec78b4ff80e4fafeba42aea910c",
+      "gpt-6-luna__2026-12-26__completed__01a2b125-4891/root__01a2b125-4891-77fe-bc14-bd4914bd6948__history_item.json": "fbbe0a7ab0a7b8920d55fc461e9d7675642dc45386892e8dc423a737a1794e46"
+    }
+  },
+  "01a2b12d-1a37-73ed-9789-12ef6c2b2581": {
+    "chain": [
+      "01a2b12d-1a37-73ed-9789-12ef6c2b2581",
+      "01a2b125-4891-77fe-bc14-bd4914bd6948"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b125-4891/child__01a2b12d-1a37-73ed-9789-12ef6c2b2581__task_metadata.json": "92ed1bbdfcfafc1fcab0c6d37f998b578d491b2c34486a9b4c035278982d171a",
+      "gpt-6-luna__2026-12-26__completed__01a2b125-4891/child__01a2b12d-1a37-73ed-9789-12ef6c2b2581__api_conversation_history.json": "f164c3d792bb6b3bbad011da56577e329a5ce23090d485531e2433bf1fefa9fd",
+      "gpt-6-luna__2026-12-26__completed__01a2b125-4891/child__01a2b12d-1a37-73ed-9789-12ef6c2b2581__ui_messages.json": "37558257f53cb98f194976dbb20da76b06a31eefb46ab75778eb2e6afb407cc0",
+      "gpt-6-luna__2026-12-26__completed__01a2b125-4891/child__01a2b12d-1a37-73ed-9789-12ef6c2b2581__history_item.json": "37af7ccfe8fa2f680be8a8983890022293aba9fbfce607beb413fdbd7da0e330"
+    }
+  },
+  "01a2b268-d561-723f-9445-364ccb74f397": {
+    "chain": [
+      "01a2b268-d561-723f-9445-364ccb74f397",
+      "01a2b268-84b3-77c8-abca-17d89ba4443c"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b268-84b3/child__01a2b268-d561-723f-9445-364ccb74f397__task_metadata.json": "76da74a2c89e7ee43141c0ab3d540e6b9c5faf0dd47978121f7300fc1b7ef116",
+      "gpt-6-luna__2026-12-26__completed__01a2b268-84b3/child__01a2b268-d561-723f-9445-364ccb74f397__api_conversation_history.json": "8b1ae09a974506020e9306afa16de25a7e5fd35ebb9284c5081d6a10ad0959fe",
+      "gpt-6-luna__2026-12-26__completed__01a2b268-84b3/child__01a2b268-d561-723f-9445-364ccb74f397__ui_messages.json": "8aec748e1b8b74e6a2b2c051a9f9c03c930aba92dce6a3fd317c15a24ec237c5",
+      "gpt-6-luna__2026-12-26__completed__01a2b268-84b3/child__01a2b268-d561-723f-9445-364ccb74f397__history_item.json": "d92065b76b0825f9721e93db039734ab2882767a54cadb4cf27bb1a221f47ea8"
+    }
+  },
+  "01a2b268-84b3-77c8-abca-17d89ba4443c": {
+    "chain": [
+      "01a2b268-84b3-77c8-abca-17d89ba4443c"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b268-84b3/root__01a2b268-84b3-77c8-abca-17d89ba4443c__api_conversation_history.json": "f1b95de878b11b7bfc1af477152dc6e996729c36d3ee61b79440cfb3b1ca8d44",
+      "gpt-6-luna__2026-12-26__completed__01a2b268-84b3/root__01a2b268-84b3-77c8-abca-17d89ba4443c__ui_messages.json": "c89eb1c0ea8ce80a456d449c2906917967bcd2832b251cc067cee69584794d33",
+      "gpt-6-luna__2026-12-26__completed__01a2b268-84b3/root__01a2b268-84b3-77c8-abca-17d89ba4443c__history_item.json": "96a2bfdfd45ceea88674ea29797d1620bca55e0bf1199ef4fc02a06f29080aae"
+    }
+  },
+  "01a29455-fa05-72e1-8603-9d3fb35a2e65": {
+    "chain": [
+      "01a29455-fa05-72e1-8603-9d3fb35a2e65",
+      "01a29453-80f2-766e-9ef0-9996c7f84a66"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29453-80f2/child__01a29455-fa05-72e1-8603-9d3fb35a2e65__task_metadata.json": "e8458c494d957a8dd23a02a1369c738eafa9ad997ffacb60572ebc3a8a734199",
+      "gpt-6-luna__2026-12-20__completed__01a29453-80f2/child__01a29455-fa05-72e1-8603-9d3fb35a2e65__api_conversation_history.json": "8d3447dc87b3ecaa410a220dbd8e19359a92017f551bf1e229a60ba186696bd8",
+      "gpt-6-luna__2026-12-20__completed__01a29453-80f2/child__01a29455-fa05-72e1-8603-9d3fb35a2e65__ui_messages.json": "0a2f528d0fe5f965521df943ac7c2d60935f6a5da0711f6672c11f529f9b5d20",
+      "gpt-6-luna__2026-12-20__completed__01a29453-80f2/child__01a29455-fa05-72e1-8603-9d3fb35a2e65__history_item.json": "b853e29a4eb097079b6203c102badbcaadaded819f3374f73cb1ae849030f9f5"
+    }
+  },
+  "01a29453-80f2-766e-9ef0-9996c7f84a66": {
+    "chain": [
+      "01a29453-80f2-766e-9ef0-9996c7f84a66"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29453-80f2/root__01a29453-80f2-766e-9ef0-9996c7f84a66__api_conversation_history.json": "e302cc82d0228964bf14e3249af999fd99dd142224a318f295e0becbfca5328c",
+      "gpt-6-luna__2026-12-20__completed__01a29453-80f2/root__01a29453-80f2-766e-9ef0-9996c7f84a66__ui_messages.json": "26377e525c03a75e4a14bea1d313df0833c11e26ef5c68654041880532b7f354",
+      "gpt-6-luna__2026-12-20__completed__01a29453-80f2/root__01a29453-80f2-766e-9ef0-9996c7f84a66__history_item.json": "9896ee6e90415d4d9626889b53ac1100fcc13311313b08a5b74ece682f9d798e"
+    }
+  },
+  "01a29453-981e-70c6-af86-0e565c9807b3": {
+    "chain": [
+      "01a29453-981e-70c6-af86-0e565c9807b3",
+      "01a29453-80f2-766e-9ef0-9996c7f84a66"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29453-80f2/child__01a29453-981e-70c6-af86-0e565c9807b3__task_metadata.json": "e2dcc856896caa9e30089049dc34df8e46415d2a9246272dd27a0cc7e8358801",
+      "gpt-6-luna__2026-12-20__completed__01a29453-80f2/child__01a29453-981e-70c6-af86-0e565c9807b3__api_conversation_history.json": "38fb969300e2f5182baca38c4d3395bb3c22f2f5eaafa8dd0bb1876c266e13e1",
+      "gpt-6-luna__2026-12-20__completed__01a29453-80f2/child__01a29453-981e-70c6-af86-0e565c9807b3__ui_messages.json": "71bf1d0fda92dbe6be196b8d27562a928e72b2ba15c400d15022338f1efc4c1c",
+      "gpt-6-luna__2026-12-20__completed__01a29453-80f2/child__01a29453-981e-70c6-af86-0e565c9807b3__history_item.json": "1e5fb594e4a2bc4e3111531ad1c316840d7d3e4bf64512a390b592d640a2d753"
+    }
+  },
+  "01a2b292-1e32-71ea-be7d-e104a69ed84d": {
+    "chain": [
+      "01a2b292-1e32-71ea-be7d-e104a69ed84d",
+      "01a2b28b-7696-773d-ab14-a1ccfc1a432e"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b28b-7696/child__01a2b292-1e32-71ea-be7d-e104a69ed84d__task_metadata.json": "df81fc114c13fefe7dfdf74b49beb858f054466a605cd1bfa19e62998119c1be",
+      "gpt-6-luna__2026-12-26__completed__01a2b28b-7696/child__01a2b292-1e32-71ea-be7d-e104a69ed84d__api_conversation_history.json": "de2b91bf5f362bb0b1e383fe5d236c485026e6ecd102135d903a78c64cca0f12",
+      "gpt-6-luna__2026-12-26__completed__01a2b28b-7696/child__01a2b292-1e32-71ea-be7d-e104a69ed84d__ui_messages.json": "a0db10217675d2193213b916d5cf6a3bb6df7fea053cf15f69f1a797b27da60d",
+      "gpt-6-luna__2026-12-26__completed__01a2b28b-7696/child__01a2b292-1e32-71ea-be7d-e104a69ed84d__history_item.json": "985f8b386fed61b221a124651019a27eda3eff5bf8afaf3a5e5da8203631b963"
+    }
+  },
+  "01a2b295-b6bb-75a1-a809-2357f7f34cbe": {
+    "chain": [
+      "01a2b295-b6bb-75a1-a809-2357f7f34cbe",
+      "01a2b28b-7696-773d-ab14-a1ccfc1a432e"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b28b-7696/child__01a2b295-b6bb-75a1-a809-2357f7f34cbe__task_metadata.json": "1a4d7ecda36b46bd8bb169a89378cf498d39ce0fb1480e63a4aff08e105ff0d2",
+      "gpt-6-luna__2026-12-26__completed__01a2b28b-7696/child__01a2b295-b6bb-75a1-a809-2357f7f34cbe__api_conversation_history.json": "3a7075ac57c9dd1ddbcff5ae83032973146e807e2a73ec26a510316875b7a896",
+      "gpt-6-luna__2026-12-26__completed__01a2b28b-7696/child__01a2b295-b6bb-75a1-a809-2357f7f34cbe__ui_messages.json": "7808b5cb5ec6ef83103de4a682f4dd1ac10f58ef730807cb5d222578f3badbe4",
+      "gpt-6-luna__2026-12-26__completed__01a2b28b-7696/child__01a2b295-b6bb-75a1-a809-2357f7f34cbe__history_item.json": "151888ccbba8f237e93ef08dce170e16400aa73a4a10279cec12f56600128133"
+    }
+  },
+  "01a2b28b-b6da-73df-8b3a-8ef1c87608fb": {
+    "chain": [
+      "01a2b28b-b6da-73df-8b3a-8ef1c87608fb",
+      "01a2b28b-7696-773d-ab14-a1ccfc1a432e"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b28b-7696/child__01a2b28b-b6da-73df-8b3a-8ef1c87608fb__task_metadata.json": "bcda335f15f544b13f33c0ae2e02efe77737dc2530f7a8cfcbefc64fddac57f1",
+      "gpt-6-luna__2026-12-26__completed__01a2b28b-7696/child__01a2b28b-b6da-73df-8b3a-8ef1c87608fb__api_conversation_history.json": "a3064f6ef570aad8b9d40fb818979fb91b8353231ce600ac7073b57de5f4c859",
+      "gpt-6-luna__2026-12-26__completed__01a2b28b-7696/child__01a2b28b-b6da-73df-8b3a-8ef1c87608fb__ui_messages.json": "39b027a5ce45d3402372abb71ab89fcd81efb14e2923665fa40ffd26d7f5d461",
+      "gpt-6-luna__2026-12-26__completed__01a2b28b-7696/child__01a2b28b-b6da-73df-8b3a-8ef1c87608fb__history_item.json": "01d38fb8c35bf36949409a2fc342256df2a12cf82d10a4ef30c4afc4176c6cf3"
+    }
+  },
+  "01a2b28b-7696-773d-ab14-a1ccfc1a432e": {
+    "chain": [
+      "01a2b28b-7696-773d-ab14-a1ccfc1a432e"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b28b-7696/root__01a2b28b-7696-773d-ab14-a1ccfc1a432e__api_conversation_history.json": "79155de4b8ea7acb304595ac0b8c940a2ff46f1879a3787d3699b5835520a2f3",
+      "gpt-6-luna__2026-12-26__completed__01a2b28b-7696/root__01a2b28b-7696-773d-ab14-a1ccfc1a432e__ui_messages.json": "d39a50a52eb59f302dd12f216e172748c23dabe1b7b84bea05059c908a6d02e6",
+      "gpt-6-luna__2026-12-26__completed__01a2b28b-7696/root__01a2b28b-7696-773d-ab14-a1ccfc1a432e__history_item.json": "b870e59f179b145155a1a1890902deebbda5b051642929fe3ec9d99668aeec85"
+    }
+  },
+  "01a2b2e4-7f7c-7031-9d94-2c5252747a94": {
+    "chain": [
+      "01a2b2e4-7f7c-7031-9d94-2c5252747a94",
+      "01a2b2ce-ec08-7179-b999-63db56310518"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2ce-ec08/child__01a2b2e4-7f7c-7031-9d94-2c5252747a94__api_conversation_history.json": "1ec964c12cc3428c98e700f98183f1e0322547b23b5e540f1887b87dc957f360",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2ce-ec08/child__01a2b2e4-7f7c-7031-9d94-2c5252747a94__ui_messages.json": "fb83170985a283df84e75f87676c05d89e3ffed1048fbd1abcadfc39307e751e",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2ce-ec08/child__01a2b2e4-7f7c-7031-9d94-2c5252747a94__history_item.json": "7e5983101ffd8158a71f6b4a65610ae5636f23758af3be5bf0bc0f9d0d97a640"
+    }
+  },
+  "01a2b2ce-ec08-7179-b999-63db56310518": {
+    "chain": [
+      "01a2b2ce-ec08-7179-b999-63db56310518"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2ce-ec08/root__01a2b2ce-ec08-7179-b999-63db56310518__api_conversation_history.json": "3acb48984f8645ec196edb1180ac01f90ad90c3960dc0d7affebad530943fe41",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2ce-ec08/root__01a2b2ce-ec08-7179-b999-63db56310518__ui_messages.json": "3123249f2e693013410971aadf0d8e1f615fdf8fc4c8389d58d7c80fad30a8fa",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2ce-ec08/root__01a2b2ce-ec08-7179-b999-63db56310518__history_item.json": "0137d84b91a0e6f5d2c371a5e00fb7088b165213f511bfdbf2dcb11c4d11a6dd"
+    }
+  },
+  "01a2b2cf-1ea3-758d-8faa-ec382e8a1920": {
+    "chain": [
+      "01a2b2cf-1ea3-758d-8faa-ec382e8a1920",
+      "01a2b2ce-ec08-7179-b999-63db56310518"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2ce-ec08/child__01a2b2cf-1ea3-758d-8faa-ec382e8a1920__api_conversation_history.json": "387ddff6b9393a5a2dff9fa6587f57088ff7ea3c5b1f779682f1ed6243af4a9d",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2ce-ec08/child__01a2b2cf-1ea3-758d-8faa-ec382e8a1920__ui_messages.json": "eb8c1dd96885609999a763a526d92957a365d257eb2f5a1415f9dfe664006fab",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2ce-ec08/child__01a2b2cf-1ea3-758d-8faa-ec382e8a1920__history_item.json": "c5a83d8b194c90a7009adbb59cf9c853a22a1061b3b1271ed9b07776672c9840"
+    }
+  },
+  "01a2b158-fb40-7612-bf42-32b345e7b430": {
+    "chain": [
+      "01a2b158-fb40-7612-bf42-32b345e7b430"
+    ],
+    "models": [
+      "gpt-6.2-astra"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6.2-astra__2026-12-26__unknown__01a2b158-fb40/root__01a2b158-fb40-7612-bf42-32b345e7b430__api_conversation_history.json": "3f2a5019f656eab8844ed87b7edf5be71d8c13f3ceef2d0e67eeecfa9d6e6d6d",
+      "gpt-6.2-astra__2026-12-26__unknown__01a2b158-fb40/root__01a2b158-fb40-7612-bf42-32b345e7b430__ui_messages.json": "5cdd70ea5509747e446acf89eacc7b5f9c946d94113750bffc7523a625565847",
+      "gpt-6.2-astra__2026-12-26__unknown__01a2b158-fb40/root__01a2b158-fb40-7612-bf42-32b345e7b430__history_item.json": "6f1f5057933536a3942270f3fe6eff6e695228daa1fb5c87212373dc0d12ca6a"
+    }
+  },
+  "01a2b15b-e6fb-76be-8004-34da340d818a": {
+    "chain": [
+      "01a2b15b-e6fb-76be-8004-34da340d818a",
+      "01a2b15b-b29e-765d-92cf-3dabcec52139"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__unknown__01a2b15b-b29e/child__01a2b15b-e6fb-76be-8004-34da340d818a__task_metadata.json": "ca9a0753c96f42703a1695e99e74ed3ed126449b3af134abc12c2f203905a8c6",
+      "gpt-5.6-luna__2026-12-26__unknown__01a2b15b-b29e/child__01a2b15b-e6fb-76be-8004-34da340d818a__api_conversation_history.json": "1a93fb0b86beb1833e7cafb4102d361a15180ae8c5b326b3d19768a47b95c76e",
+      "gpt-5.6-luna__2026-12-26__unknown__01a2b15b-b29e/child__01a2b15b-e6fb-76be-8004-34da340d818a__ui_messages.json": "8ecc59421fbf25b15909b30d92823693ccb645b3268c76fc145164e6b1f371b4",
+      "gpt-5.6-luna__2026-12-26__unknown__01a2b15b-b29e/child__01a2b15b-e6fb-76be-8004-34da340d818a__history_item.json": "bf061289f1ca1a5cdf0f70b3483d90b76dbe407a9d78ae0dc442e07b394769ee"
+    }
+  },
+  "01a2b15f-f08d-767c-93ab-bfb7089ad20a": {
+    "chain": [
+      "01a2b15f-f08d-767c-93ab-bfb7089ad20a",
+      "01a2b15b-b29e-765d-92cf-3dabcec52139"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__unknown__01a2b15b-b29e/child__01a2b15f-f08d-767c-93ab-bfb7089ad20a__api_conversation_history.json": "4b94e5b20c98381a2b36f56382e2b8cd90790a5d74e88c7895c192e9c852caf5",
+      "gpt-5.6-luna__2026-12-26__unknown__01a2b15b-b29e/child__01a2b15f-f08d-767c-93ab-bfb7089ad20a__ui_messages.json": "f8a6bbb7ead4a9b9575a3d90df4a8694d36ed2782d60efeb2c3cb27cdf47dd8f",
+      "gpt-5.6-luna__2026-12-26__unknown__01a2b15b-b29e/child__01a2b15f-f08d-767c-93ab-bfb7089ad20a__history_item.json": "5f78443241270d8d7643c0fd87ad901dc93932c679d18a5b04da01e63d164b40"
+    }
+  },
+  "01a2b15b-b29e-765d-92cf-3dabcec52139": {
+    "chain": [
+      "01a2b15b-b29e-765d-92cf-3dabcec52139"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__unknown__01a2b15b-b29e/root__01a2b15b-b29e-765d-92cf-3dabcec52139__api_conversation_history.json": "ec2d46a1a44c51490e4241b390e6ce9998464a8b49fdd8489bcd116edcddf63f",
+      "gpt-5.6-luna__2026-12-26__unknown__01a2b15b-b29e/root__01a2b15b-b29e-765d-92cf-3dabcec52139__ui_messages.json": "85ba8282ed874391e015a9619c4a05f3320d83a1d70e5c6d26614cc1c0939fed",
+      "gpt-5.6-luna__2026-12-26__unknown__01a2b15b-b29e/root__01a2b15b-b29e-765d-92cf-3dabcec52139__history_item.json": "271cefde73acc9ef5d24a86cf525ba7e5a3dda442f32986c75ad1ee2b55f8438"
+    }
+  },
+  "01a2945e-6bf0-71dc-b805-9e2027e8d0e3": {
+    "chain": [
+      "01a2945e-6bf0-71dc-b805-9e2027e8d0e3"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-20__unknown__01a2945e-6bf0/root__01a2945e-6bf0-71dc-b805-9e2027e8d0e3__api_conversation_history.json": "e7caf4212b3b76653027ee33748e69584db119bb998e98a96309d78d0921e783",
+      "gpt-6-luna__2026-12-20__unknown__01a2945e-6bf0/root__01a2945e-6bf0-71dc-b805-9e2027e8d0e3__ui_messages.json": "2026b32d2517d90011b5a297e31328e0d12d81ccaac58b97f9725135fdd3870f",
+      "gpt-6-luna__2026-12-20__unknown__01a2945e-6bf0/root__01a2945e-6bf0-71dc-b805-9e2027e8d0e3__history_item.json": "a9cebc6e8889da1a41c1bf5da0e8abc457d165b4ba65b67e26d5496747ab047a"
+    }
+  },
+  "01a2945e-78e6-714d-99eb-ea581b9dfa7c": {
+    "chain": [
+      "01a2945e-78e6-714d-99eb-ea581b9dfa7c",
+      "01a2945e-6bf0-71dc-b805-9e2027e8d0e3"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "awaitingChildId",
+      "childIds",
+      "delegatedToId",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__unknown__01a2945e-6bf0/child__01a2945e-78e6-714d-99eb-ea581b9dfa7c__api_conversation_history.json": "d4dbaacab09a1d36db144c7215e81764ffb8455d78118d1d9f1583711bc28828",
+      "gpt-6-luna__2026-12-20__unknown__01a2945e-6bf0/child__01a2945e-78e6-714d-99eb-ea581b9dfa7c__ui_messages.json": "302102741da2cd18370d90a8ed85eb7081c9dd71fce55b90cca0a3e944dde9bd",
+      "gpt-6-luna__2026-12-20__unknown__01a2945e-6bf0/child__01a2945e-78e6-714d-99eb-ea581b9dfa7c__history_item.json": "68eedfa6dc6926fb3a5745229428148564a133f7b2290ceb0a3402c55dbbc11a"
+    }
+  },
+  "01a26958-17e3-77c9-a27a-89fd17ad586f": {
+    "chain": [
+      "01a26958-17e3-77c9-a27a-89fd17ad586f"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-12__completed__01a26958-17e3/root__01a26958-17e3-77c9-a27a-89fd17ad586f__api_conversation_history.json": "0be917d64db1d95dfc92920647a9e70bf66111d2f8ba017e92f1264962e7ec52",
+      "gpt-6-luna__2026-12-12__completed__01a26958-17e3/root__01a26958-17e3-77c9-a27a-89fd17ad586f__ui_messages.json": "42cc6f384a675ebc5b7bc6d74fb124e5255d75b52b95f4af783ee1e1f9000801",
+      "gpt-6-luna__2026-12-12__completed__01a26958-17e3/root__01a26958-17e3-77c9-a27a-89fd17ad586f__history_item.json": "cc9d94439a524028f6963a2d31e89a6f0a6d2cbe5cd4f36a8d937c2470cb9524"
+    }
+  },
+  "01a2940e-248c-7763-89e1-6a6826963e20": {
+    "chain": [
+      "01a2940e-248c-7763-89e1-6a6826963e20"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a2940e-248c/root__01a2940e-248c-7763-89e1-6a6826963e20__api_conversation_history.json": "a5cbdf78c25e2e6e2be02f2613cad8e2dcc78df376ce061c2d8dfe3564aef341",
+      "gpt-6-luna__2026-12-20__completed__01a2940e-248c/root__01a2940e-248c-7763-89e1-6a6826963e20__ui_messages.json": "19b61927db8df4509779cabb14e764b8ee1ea384dbe4cb8b925fd00d1c9cc5e0",
+      "gpt-6-luna__2026-12-20__completed__01a2940e-248c/root__01a2940e-248c-7763-89e1-6a6826963e20__history_item.json": "fe7b9cdfa33c47c41190c50c86548a828abb030c90b2093e1c7b0ee1ab6db408"
+    }
+  },
+  "01a2940e-3b54-75b5-9e10-b2ffb659a306": {
+    "chain": [
+      "01a2940e-3b54-75b5-9e10-b2ffb659a306",
+      "01a2940e-248c-7763-89e1-6a6826963e20"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a2940e-248c/child__01a2940e-3b54-75b5-9e10-b2ffb659a306__task_metadata.json": "0385aa235c708f0ae50ad5d8ae7bc6faab64c309ee97b079fbec3111c36ada55",
+      "gpt-6-luna__2026-12-20__completed__01a2940e-248c/child__01a2940e-3b54-75b5-9e10-b2ffb659a306__api_conversation_history.json": "ba0589b281c72836667ff882a6cc008e589a5596c0afc241ce8b2980605cf10c",
+      "gpt-6-luna__2026-12-20__completed__01a2940e-248c/child__01a2940e-3b54-75b5-9e10-b2ffb659a306__ui_messages.json": "f46206b707b6e36d4fd8da58bbe7e6e2add1664afb840529792b197f581643b5",
+      "gpt-6-luna__2026-12-20__completed__01a2940e-248c/child__01a2940e-3b54-75b5-9e10-b2ffb659a306__history_item.json": "ed1e5d6e84878f9842a3245e5a0bd18cf579c75cbd827b182578e8ba2ea83385"
+    }
+  },
+  "01a29445-9a0d-763a-a522-1fe6aef5491c": {
+    "chain": [
+      "01a29445-9a0d-763a-a522-1fe6aef5491c",
+      "01a29437-f4da-75aa-ade8-6e526f3597a7"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29437-f4da/child__01a29445-9a0d-763a-a522-1fe6aef5491c__task_metadata.json": "2f781b9aa8fdc7574d84a50034f2d3da93cd9257a713b0f9765216acdfe4e050",
+      "gpt-6-luna__2026-12-20__completed__01a29437-f4da/child__01a29445-9a0d-763a-a522-1fe6aef5491c__api_conversation_history.json": "4a1a30b8d5f073c6868e6876a41eaaf83695c4aa511a08c49a0360edc32768b7",
+      "gpt-6-luna__2026-12-20__completed__01a29437-f4da/child__01a29445-9a0d-763a-a522-1fe6aef5491c__ui_messages.json": "a2259b654271cbf4bbc93163554ccbe0b4f5f41462181f6c72dd983abb15fb86",
+      "gpt-6-luna__2026-12-20__completed__01a29437-f4da/child__01a29445-9a0d-763a-a522-1fe6aef5491c__history_item.json": "0d2b8b5847edddedbf212c1aef8118e92da2d725c69cd555ace51d3e17715500"
+    }
+  },
+  "01a29438-119e-732c-8ca1-0c65d32188cf": {
+    "chain": [
+      "01a29438-119e-732c-8ca1-0c65d32188cf",
+      "01a29437-f4da-75aa-ade8-6e526f3597a7"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29437-f4da/child__01a29438-119e-732c-8ca1-0c65d32188cf__task_metadata.json": "83de81a25e2acbc59270f5a0ad50535fa703c1e85aca156e42832f9593d6ef1e",
+      "gpt-6-luna__2026-12-20__completed__01a29437-f4da/child__01a29438-119e-732c-8ca1-0c65d32188cf__api_conversation_history.json": "d57ebb84a7e325cd7d8fe0f35603c3eb03e0a3d19ad34c66b91138371cc1135d",
+      "gpt-6-luna__2026-12-20__completed__01a29437-f4da/child__01a29438-119e-732c-8ca1-0c65d32188cf__ui_messages.json": "580e07b7abe9f2f0eabcaa358b6319f0b364a40fb5ab1abccc2e309a0cec37b3",
+      "gpt-6-luna__2026-12-20__completed__01a29437-f4da/child__01a29438-119e-732c-8ca1-0c65d32188cf__history_item.json": "127d7e38c8d2ff099625fc087f342d686c55f099b562f78f4632e3da6916a1f0"
+    }
+  },
+  "01a29437-f4da-75aa-ade8-6e526f3597a7": {
+    "chain": [
+      "01a29437-f4da-75aa-ade8-6e526f3597a7"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29437-f4da/root__01a29437-f4da-75aa-ade8-6e526f3597a7__api_conversation_history.json": "0155a8cfd0a67e1dbbd7600572fcb1a5f21c4d63cef662e929baa1cd44cf34e8",
+      "gpt-6-luna__2026-12-20__completed__01a29437-f4da/root__01a29437-f4da-75aa-ade8-6e526f3597a7__ui_messages.json": "c9ef518269421d96fbc713330cde2090af08719f098f7c9c934bccdc55b9af50",
+      "gpt-6-luna__2026-12-20__completed__01a29437-f4da/root__01a29437-f4da-75aa-ade8-6e526f3597a7__history_item.json": "3eb19517dfb369ecd838dd159cb02ce9458e92ee4cc78fa80c84055285afbf18"
+    }
+  },
+  "01a29460-d570-77b8-be2f-cc3bf991d68e": {
+    "chain": [
+      "01a29460-d570-77b8-be2f-cc3bf991d68e"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29460-d570/root__01a29460-d570-77b8-be2f-cc3bf991d68e__api_conversation_history.json": "c56ffb955848ad9809851ff91679e89e92e25850ff7cd2d16ea249bb8c99b1d8",
+      "gpt-6-luna__2026-12-20__completed__01a29460-d570/root__01a29460-d570-77b8-be2f-cc3bf991d68e__ui_messages.json": "46ce140d1240123de31ba70b815e878e8a2afc1df7535cff0717292d26f27fb5",
+      "gpt-6-luna__2026-12-20__completed__01a29460-d570/root__01a29460-d570-77b8-be2f-cc3bf991d68e__history_item.json": "172d19ec612a14a99036d39a1190e5e689927b4712f315e7d1b90cc4624c615b"
+    }
+  },
+  "01a2b160-bb9b-7045-8d45-ca47e8df5a79": {
+    "chain": [
+      "01a2b160-bb9b-7045-8d45-ca47e8df5a79",
+      "01a2b160-8fb3-7580-b533-7fa5441911f6"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__completed__01a2b160-8fb3/child__01a2b160-bb9b-7045-8d45-ca47e8df5a79__task_metadata.json": "aa2b467aacb8be0a33565f395c668723ccca909310a37b912a8b6139b5fdda47",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b160-8fb3/child__01a2b160-bb9b-7045-8d45-ca47e8df5a79__api_conversation_history.json": "f16980ce29c6828c8b296cf066d5a9097b9bdf6f34f6ade3be5467aafa84b44e",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b160-8fb3/child__01a2b160-bb9b-7045-8d45-ca47e8df5a79__ui_messages.json": "e642223ca96c406b71df4068618184afe63fc34154f9ed46da971fc6e3c5a4d7",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b160-8fb3/child__01a2b160-bb9b-7045-8d45-ca47e8df5a79__history_item.json": "9cba4636496faec9707e5902e10fc0298d181540bfacb25a2c641e4d14cd2182"
+    }
+  },
+  "01a2b160-8fb3-7580-b533-7fa5441911f6": {
+    "chain": [
+      "01a2b160-8fb3-7580-b533-7fa5441911f6"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__completed__01a2b160-8fb3/root__01a2b160-8fb3-7580-b533-7fa5441911f6__api_conversation_history.json": "ca1328936d65a378bb84f341d66840bc028e94ac6d47e543dc3d7a80b78697f6",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b160-8fb3/root__01a2b160-8fb3-7580-b533-7fa5441911f6__ui_messages.json": "4ea00e13416e8911f2cc75ea8b2517991e22a1ea1688c9c9733566a3a731dcff",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b160-8fb3/root__01a2b160-8fb3-7580-b533-7fa5441911f6__history_item.json": "049657d7c03a01e80b564be2072943fb00e493dcea4a6bfb1d3ba3db130c4c92"
+    }
+  },
+  "01a2b105-1d50-7709-b8cd-a416c8fd16c4": {
+    "chain": [
+      "01a2b105-1d50-7709-b8cd-a416c8fd16c4"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b105-1d50/root__01a2b105-1d50-7709-b8cd-a416c8fd16c4__api_conversation_history.json": "1ade8b51fba0df8c00ab9c677a248ef99b35821b8a61bd1dedac711ffbe21c20",
+      "gpt-6-luna__2026-12-26__completed__01a2b105-1d50/root__01a2b105-1d50-7709-b8cd-a416c8fd16c4__ui_messages.json": "c6dadcb295fe62e6ea9b89d33ba60e7899a02d74fb7d96b58b078a2c14a77eba",
+      "gpt-6-luna__2026-12-26__completed__01a2b105-1d50/root__01a2b105-1d50-7709-b8cd-a416c8fd16c4__history_item.json": "b56dab9c64dcf4cc787c35eac29ce799007bacba91c7eb3aacc5261de39241e3"
+    }
+  },
+  "01a2b10e-f9bf-77fe-8877-d385ed75c860": {
+    "chain": [
+      "01a2b10e-f9bf-77fe-8877-d385ed75c860",
+      "01a2b10e-cb72-753f-ae59-7ce827ab2d45"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b10e-cb72/child__01a2b10e-f9bf-77fe-8877-d385ed75c860__api_conversation_history.json": "cc0c6586bce9c7b02e748ee7701e4b7d1ffdc92fcc2c22aaa331563c67a05d96",
+      "gpt-6-luna__2026-12-26__completed__01a2b10e-cb72/child__01a2b10e-f9bf-77fe-8877-d385ed75c860__ui_messages.json": "d08bdbbbcbc051354737301f474ad0bd50db9ea87c3e09afac616a04c8b3b195",
+      "gpt-6-luna__2026-12-26__completed__01a2b10e-cb72/child__01a2b10e-f9bf-77fe-8877-d385ed75c860__history_item.json": "19cd46de38d3132627dc137f3f6eb52fe5406393ef3c6a7590f27f82d450d2d9"
+    }
+  },
+  "01a2b10e-cb72-753f-ae59-7ce827ab2d45": {
+    "chain": [
+      "01a2b10e-cb72-753f-ae59-7ce827ab2d45"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b10e-cb72/root__01a2b10e-cb72-753f-ae59-7ce827ab2d45__api_conversation_history.json": "0326f6f830d9641848fc981b6d5ea09b643dde02dcbf326c0abb73bd3bd65c0c",
+      "gpt-6-luna__2026-12-26__completed__01a2b10e-cb72/root__01a2b10e-cb72-753f-ae59-7ce827ab2d45__ui_messages.json": "0b51039a8b7beba87c98238ed671a21ce00b776790e3e827ca2d312da7196897",
+      "gpt-6-luna__2026-12-26__completed__01a2b10e-cb72/root__01a2b10e-cb72-753f-ae59-7ce827ab2d45__history_item.json": "b12e6cda8cb60e2d97d2bff9ce17c6426a12485c114d154c2003e470512a5d48"
+    }
+  },
+  "01a2b2ec-3224-76ee-a18a-5ca9a30d8e51": {
+    "chain": [
+      "01a2b2ec-3224-76ee-a18a-5ca9a30d8e51",
+      "01a2b2eb-e768-75ee-ac49-1233107a0d72"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2eb-e768/child__01a2b2ec-3224-76ee-a18a-5ca9a30d8e51__task_metadata.json": "1f390f1a92079c13719e5908855bca06b359cfaf74c50c78757f29f126dfa1a0",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2eb-e768/child__01a2b2ec-3224-76ee-a18a-5ca9a30d8e51__api_conversation_history.json": "7432527a6e504892d7bfae29f23a9b00e95ac50bf9c6e124a29b87607f9524a3",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2eb-e768/child__01a2b2ec-3224-76ee-a18a-5ca9a30d8e51__ui_messages.json": "12a496582af447b520805ddf97fe61405427191d6b647d396bae9176a2d8e36a",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2eb-e768/child__01a2b2ec-3224-76ee-a18a-5ca9a30d8e51__history_item.json": "16ce3e4a0bc02dbd58c44ff7185e4e66e551a8f423b63a01297d8787de774e41"
+    }
+  },
+  "01a2b2eb-e768-75ee-ac49-1233107a0d72": {
+    "chain": [
+      "01a2b2eb-e768-75ee-ac49-1233107a0d72"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2eb-e768/root__01a2b2eb-e768-75ee-ac49-1233107a0d72__api_conversation_history.json": "d2e0d43c5e9e44b4a86bd8c5f714a7098f428f56a59e86d4bcba3296c0ed7a35",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2eb-e768/root__01a2b2eb-e768-75ee-ac49-1233107a0d72__ui_messages.json": "704d11f60ee187d75f731b168502c5d946bdcde044b2a8769a8d51ab9a478b4a",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2eb-e768/root__01a2b2eb-e768-75ee-ac49-1233107a0d72__history_item.json": "e7404e6cdba8c066bd5667aff7f616598e388daea416bf5f5d91fddc3a6cc1a2"
+    }
+  },
+  "01a2b2fa-df50-75d2-b5dd-82222d854f16": {
+    "chain": [
+      "01a2b2fa-df50-75d2-b5dd-82222d854f16",
+      "01a2b2eb-e768-75ee-ac49-1233107a0d72"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2eb-e768/child__01a2b2fa-df50-75d2-b5dd-82222d854f16__task_metadata.json": "d79727a2200ba7d6a58dff7d659412dd4d382b8ebf0580318ea28b11920caafd",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2eb-e768/child__01a2b2fa-df50-75d2-b5dd-82222d854f16__api_conversation_history.json": "e6638261a830b06a88c106cc1bfac8801516c303de55a8584158effba2940667",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2eb-e768/child__01a2b2fa-df50-75d2-b5dd-82222d854f16__ui_messages.json": "18b40e991342a3dd0b8541cf7c6d7deedff2133795162c7fdd087131be642d96",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b2eb-e768/child__01a2b2fa-df50-75d2-b5dd-82222d854f16__history_item.json": "d8258f06e2ad54f9a3e04dce6217cac66a9a37204c989908089c753cf650e2b6"
+    }
+  },
+  "01a2b147-e8af-769f-bc4f-26a90fd9ac56": {
+    "chain": [
+      "01a2b147-e8af-769f-bc4f-26a90fd9ac56"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b147-e8af/root__01a2b147-e8af-769f-bc4f-26a90fd9ac56__api_conversation_history.json": "ec869d6d7c2f9a0e4a835abd152bec77ba2fa018ec44522016d437b25f06add7",
+      "gpt-6-luna__2026-12-26__completed__01a2b147-e8af/root__01a2b147-e8af-769f-bc4f-26a90fd9ac56__ui_messages.json": "7a72e4b4457b28ca40ac762e7bf0dd0e86204fc723a33b3ddd9af4e7a688f701",
+      "gpt-6-luna__2026-12-26__completed__01a2b147-e8af/root__01a2b147-e8af-769f-bc4f-26a90fd9ac56__history_item.json": "678227d4703f9ec5bf7fa35d7db9b57364a17c27791c729ffe1408f07718fd09"
+    }
+  },
+  "01a2b148-0254-7268-8c97-fc7a2aba7c6f": {
+    "chain": [
+      "01a2b148-0254-7268-8c97-fc7a2aba7c6f",
+      "01a2b147-e8af-769f-bc4f-26a90fd9ac56"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b147-e8af/child__01a2b148-0254-7268-8c97-fc7a2aba7c6f__api_conversation_history.json": "05959120cc0cc44358c8415e02bc025ae91fc87d04d26d4f52ddad16fbb26681",
+      "gpt-6-luna__2026-12-26__completed__01a2b147-e8af/child__01a2b148-0254-7268-8c97-fc7a2aba7c6f__ui_messages.json": "fecb87f83d1c78a75c7e9a165c1dc7124dc62778947eb2085ea330e0c6b8a991",
+      "gpt-6-luna__2026-12-26__completed__01a2b147-e8af/child__01a2b148-0254-7268-8c97-fc7a2aba7c6f__history_item.json": "b097e24d5fde454ada21ef918791e94d95318409ea6d41445194b51f10fb3d55"
+    }
+  },
+  "01a2b164-425c-77a8-9b43-011f9e113f52": {
+    "chain": [
+      "01a2b164-425c-77a8-9b43-011f9e113f52",
+      "01a2b164-0d8f-75a0-81a6-d680f50d53b1"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__completed__01a2b164-0d8f/child__01a2b164-425c-77a8-9b43-011f9e113f52__task_metadata.json": "330a21a2648ff2cda51510a041989858b486bb7f0aaf42e13a55cf7abbfc8280",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b164-0d8f/child__01a2b164-425c-77a8-9b43-011f9e113f52__api_conversation_history.json": "97451caca29bb7ce385c33a2e1dc8c2ad94b6046e488b50a5656f48d172dbe6b",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b164-0d8f/child__01a2b164-425c-77a8-9b43-011f9e113f52__ui_messages.json": "6aaf8ea898eedfc1ac7dd21ec586b0af201e6d5e6f92639a59a769f5b7147e75",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b164-0d8f/child__01a2b164-425c-77a8-9b43-011f9e113f52__history_item.json": "d82ad682e2e73894c2e9201f0547009d388d6ab2c29c03b36beb49d0e4d95839"
+    }
+  },
+  "01a2b164-0d8f-75a0-81a6-d680f50d53b1": {
+    "chain": [
+      "01a2b164-0d8f-75a0-81a6-d680f50d53b1"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__completed__01a2b164-0d8f/root__01a2b164-0d8f-75a0-81a6-d680f50d53b1__api_conversation_history.json": "b10fd6b7e00eee38ac12da68e813d30bd085a9525220f2ea9b7561ef120d4121",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b164-0d8f/root__01a2b164-0d8f-75a0-81a6-d680f50d53b1__ui_messages.json": "edc01b36139e5996fecf3e570ff5b7b8596fb57cd60442bddd599b1346164b51",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b164-0d8f/root__01a2b164-0d8f-75a0-81a6-d680f50d53b1__history_item.json": "734cf23336ba9062d0c0a7f4121aa73e6997429a8fb49f3323024fe96d8bb5d7"
+    }
+  },
+  "01a2b159-ce68-7460-a1a6-0bf22806290f": {
+    "chain": [
+      "01a2b159-ce68-7460-a1a6-0bf22806290f"
+    ],
+    "models": [
+      "gpt-6-sol"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-sol__2026-12-26__unknown__01a2b159-ce68/root__01a2b159-ce68-7460-a1a6-0bf22806290f__api_conversation_history.json": "a441273a5baf83766cedb437bfa09056d33fb98ff61c52fe6dbe8a0d1a18bacb",
+      "gpt-6-sol__2026-12-26__unknown__01a2b159-ce68/root__01a2b159-ce68-7460-a1a6-0bf22806290f__ui_messages.json": "138876c74a88b41249fb24faf7ea364cc506dfc803cfb00a8f52eae195f95558",
+      "gpt-6-sol__2026-12-26__unknown__01a2b159-ce68/root__01a2b159-ce68-7460-a1a6-0bf22806290f__history_item.json": "b7d9fd3241aa7834c66797b3511a3d3cba63bcda5cb2b8ee50efe9530e957d86"
+    }
+  },
+  "01a29413-9359-762d-98a4-5581fe17b194": {
+    "chain": [
+      "01a29413-9359-762d-98a4-5581fe17b194"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29413-9359/root__01a29413-9359-762d-98a4-5581fe17b194__api_conversation_history.json": "7641c1c666fee548a7b5d2db6ebaac13846d0d94908fac221086dfb48c952dea",
+      "gpt-6-luna__2026-12-20__completed__01a29413-9359/root__01a29413-9359-762d-98a4-5581fe17b194__ui_messages.json": "4764316b8ff9fc81a9ea73c24dee0e72d0a2c9ef5792676e4ab0d3a6ba65efc2",
+      "gpt-6-luna__2026-12-20__completed__01a29413-9359/root__01a29413-9359-762d-98a4-5581fe17b194__history_item.json": "0a466b57aa878adcdffa65b6a9935399dd7e8b0be33022b3fd9c56589f18aeee"
+    }
+  },
+  "01a29413-a875-76ac-bb37-90b6997e2f5d": {
+    "chain": [
+      "01a29413-a875-76ac-bb37-90b6997e2f5d",
+      "01a29413-9359-762d-98a4-5581fe17b194"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29413-9359/child__01a29413-a875-76ac-bb37-90b6997e2f5d__task_metadata.json": "e02d82fcd11c7f44671d2ceacb99bcc98181dc5dcad3eaf7b208725bd2335d45",
+      "gpt-6-luna__2026-12-20__completed__01a29413-9359/child__01a29413-a875-76ac-bb37-90b6997e2f5d__api_conversation_history.json": "3f2c45a3ed98e97e39c296d47b7fa6f54a4b424dac8fa07171b7e8fc6ccb1e73",
+      "gpt-6-luna__2026-12-20__completed__01a29413-9359/child__01a29413-a875-76ac-bb37-90b6997e2f5d__ui_messages.json": "e815e0db7d7ae983d13f9e337896bc193a25540a8d9bff2105a70220533ffa00",
+      "gpt-6-luna__2026-12-20__completed__01a29413-9359/child__01a29413-a875-76ac-bb37-90b6997e2f5d__history_item.json": "50c2890d603b59739c9dd304593365441556eb21640aed0d667846c423e84e19"
+    }
+  },
+  "01a2945e-b1b0-74dc-abd2-ee32a515952a": {
+    "chain": [
+      "01a2945e-b1b0-74dc-abd2-ee32a515952a"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a2945e-b1b0/root__01a2945e-b1b0-74dc-abd2-ee32a515952a__api_conversation_history.json": "c4c7ef3b32d82a88cc5e10d81740ea63ffb9f2e3e048d7db925baf583d611ddf",
+      "gpt-6-luna__2026-12-20__completed__01a2945e-b1b0/root__01a2945e-b1b0-74dc-abd2-ee32a515952a__ui_messages.json": "0e69953d3c85c30d143dfc5f9cccb8d0f6f33b829f97f32c8051aa686a7d7323",
+      "gpt-6-luna__2026-12-20__completed__01a2945e-b1b0/root__01a2945e-b1b0-74dc-abd2-ee32a515952a__history_item.json": "29d3ac28fb3d1e4f35818a6e851aed004b0e54fc0afc8f5a711d3c1bb98fc8ad"
+    }
+  },
+  "01a29463-3c3b-775f-9986-9692894ecee3": {
+    "chain": [
+      "01a29463-3c3b-775f-9986-9692894ecee3"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a29463-3c3b/root__01a29463-3c3b-775f-9986-9692894ecee3__api_conversation_history.json": "d515802a5a1910d6da134f9cc54a525e20b9d9c52c5d1902a536e76ce3deab93",
+      "gpt-6-luna__2026-12-20__completed__01a29463-3c3b/root__01a29463-3c3b-775f-9986-9692894ecee3__ui_messages.json": "3f68a6188ab070975b637b395833560ed9a9f1aa66d0066217ce7ef7b8f8d374",
+      "gpt-6-luna__2026-12-20__completed__01a29463-3c3b/root__01a29463-3c3b-775f-9986-9692894ecee3__history_item.json": "8fdf5a05939f643b374a6628b1da3980d7a941b35e2ce06e249d19d59b586225"
+    }
+  },
+  "01a2b289-c175-70b8-96c7-2c9063bb49c0": {
+    "chain": [
+      "01a2b289-c175-70b8-96c7-2c9063bb49c0"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b289-c175/root__01a2b289-c175-70b8-96c7-2c9063bb49c0__api_conversation_history.json": "a38ed951baa6743a8d840ac9217ac3e9c662b70d377a93799ec337cfa2e25758",
+      "gpt-6-luna__2026-12-26__completed__01a2b289-c175/root__01a2b289-c175-70b8-96c7-2c9063bb49c0__ui_messages.json": "0455217aada98f04774683773e6bffe30c479d8a7d597c377d4ae212cfe07318",
+      "gpt-6-luna__2026-12-26__completed__01a2b289-c175/root__01a2b289-c175-70b8-96c7-2c9063bb49c0__history_item.json": "dd0b018b32183a24873ddc3a068035cd22bbccd419a73fb1fc003220cb4f0388"
+    }
+  },
+  "01a2b306-9ea8-7628-95b0-6e9b75547305": {
+    "chain": [
+      "01a2b306-9ea8-7628-95b0-6e9b75547305"
+    ],
+    "models": [
+      "gpt-6-luna",
+      "gpt-6.2-sol",
+      "gpt-6.3-astra"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna+gpt-6.2-sol+gpt-6.3-astra__2026-12-26__unknown__01a2b306-9ea8/root__01a2b306-9ea8-7628-95b0-6e9b75547305__api_conversation_history.json": "0de05216c279edd6947a0a20f31403bb4e2219b86d6eefb3264030bb49ab78ac",
+      "gpt-6-luna+gpt-6.2-sol+gpt-6.3-astra__2026-12-26__unknown__01a2b306-9ea8/root__01a2b306-9ea8-7628-95b0-6e9b75547305__ui_messages.json": "2cb2f313979dba299ec5f0f48a53941e1009d9786ec5514d67c0ef6ecb88c408",
+      "gpt-6-luna+gpt-6.2-sol+gpt-6.3-astra__2026-12-26__unknown__01a2b306-9ea8/root__01a2b306-9ea8-7628-95b0-6e9b75547305__history_item.json": "f6a5ff72ee1325bd2fefb1f677dacc7b4e71b3ba05f1aaf3559d62d5493abb13"
+    }
+  },
+  "01a2b306-baea-7249-b8f2-13ea9d4342e0": {
+    "chain": [
+      "01a2b306-baea-7249-b8f2-13ea9d4342e0",
+      "01a2b306-9ea8-7628-95b0-6e9b75547305"
+    ],
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "evidence": [
+      "childIds",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna+gpt-6.2-sol+gpt-6.3-astra__2026-12-26__unknown__01a2b306-9ea8/child__01a2b306-baea-7249-b8f2-13ea9d4342e0__api_conversation_history.json": "a9a81edde89bb5271dae6f9a62be9482d3d23dcc67909e07e0efa03e4a0e0ef7",
+      "gpt-6-luna+gpt-6.2-sol+gpt-6.3-astra__2026-12-26__unknown__01a2b306-9ea8/child__01a2b306-baea-7249-b8f2-13ea9d4342e0__ui_messages.json": "27d16c1fca12d4e76903aae9d7db5165a8a664534c1e98406512cba2cf891043",
+      "gpt-6-luna+gpt-6.2-sol+gpt-6.3-astra__2026-12-26__unknown__01a2b306-9ea8/child__01a2b306-baea-7249-b8f2-13ea9d4342e0__history_item.json": "3834586cda30550a5c40affa3ad671600de4759065e5d57a319901eba838ebf7"
+    }
+  },
+  "01a2b108-bb10-706b-a996-f300e0544e4f": {
+    "chain": [
+      "01a2b108-bb10-706b-a996-f300e0544e4f"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b108-bb10/root__01a2b108-bb10-706b-a996-f300e0544e4f__api_conversation_history.json": "a44e6f723691b573a77f5d4397e9c5c6d62c67371bb7bf0c089aa965809a52c7",
+      "gpt-6-luna__2026-12-26__completed__01a2b108-bb10/root__01a2b108-bb10-706b-a996-f300e0544e4f__ui_messages.json": "6f092462d303ce22d71e110adb652623d70378aba5bea0a53705f4e16b47b787",
+      "gpt-6-luna__2026-12-26__completed__01a2b108-bb10/root__01a2b108-bb10-706b-a996-f300e0544e4f__history_item.json": "0914b0b2e1b859ca53b945d1ffe58e74b69b53469507178413258999d991b572"
+    }
+  },
+  "01a2b108-cad8-752c-bb99-99884708bf60": {
+    "chain": [
+      "01a2b108-cad8-752c-bb99-99884708bf60",
+      "01a2b108-bb10-706b-a996-f300e0544e4f"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b108-bb10/child__01a2b108-cad8-752c-bb99-99884708bf60__task_metadata.json": "ffa18c56f4083ae09dd2291fcdf494af8589a0b1a8bc499e4857e08e444a8198",
+      "gpt-6-luna__2026-12-26__completed__01a2b108-bb10/child__01a2b108-cad8-752c-bb99-99884708bf60__api_conversation_history.json": "9b0a4a4857e70a75ee72d201feabe93b8be5c1ea37187821c25596fcf80e6eb2",
+      "gpt-6-luna__2026-12-26__completed__01a2b108-bb10/child__01a2b108-cad8-752c-bb99-99884708bf60__ui_messages.json": "34b5e1c9b53b55faa1c7202ad44827b4292213ba9dc081f88048e095feddea48",
+      "gpt-6-luna__2026-12-26__completed__01a2b108-bb10/child__01a2b108-cad8-752c-bb99-99884708bf60__history_item.json": "973a96d574c823d0238051441cbc729adcefe710922d41128bbfbf7acae1b124"
+    }
+  },
+  "01a2b159-6eff-772f-856b-83ba7b31433a": {
+    "chain": [
+      "01a2b159-6eff-772f-856b-83ba7b31433a"
+    ],
+    "models": [
+      "gpt-6.1-sol"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6.1-sol__2026-12-26__unknown__01a2b159-6eff/root__01a2b159-6eff-772f-856b-83ba7b31433a__api_conversation_history.json": "f3b78dfcdc1940d1e091a682fe332a4b47bb1dc7d706b2afd4b3e2e733375014",
+      "gpt-6.1-sol__2026-12-26__unknown__01a2b159-6eff/root__01a2b159-6eff-772f-856b-83ba7b31433a__ui_messages.json": "a3d9adc310fff7a9175f7dd1d1bc2e666ff2adcb061bf5430832179b0c86a2b7",
+      "gpt-6.1-sol__2026-12-26__unknown__01a2b159-6eff/root__01a2b159-6eff-772f-856b-83ba7b31433a__history_item.json": "e25b93145b5b0a8e08a878d730d7e7e7132a6e7c70633db584ca4ac635484204"
+    }
+  },
+  "01a2b10b-513c-742d-bd54-f6a588730323": {
+    "chain": [
+      "01a2b10b-513c-742d-bd54-f6a588730323"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b10b-513c/root__01a2b10b-513c-742d-bd54-f6a588730323__api_conversation_history.json": "232f4978d59bdfbe5bc1e170de6c86c1099a6ae0e63054c74145dbf9ae1eb786",
+      "gpt-6-luna__2026-12-26__completed__01a2b10b-513c/root__01a2b10b-513c-742d-bd54-f6a588730323__ui_messages.json": "cad3418e739fc1fba4c125400caef16d51121e6a705fc10b70260f404caadbc1",
+      "gpt-6-luna__2026-12-26__completed__01a2b10b-513c/root__01a2b10b-513c-742d-bd54-f6a588730323__history_item.json": "c1ec2e447d58563602777988721f241fce1f762b4eb8e0ef6b70ed821b9450c6"
+    }
+  },
+  "01a2b10b-5f5f-746c-a358-a28c503e6342": {
+    "chain": [
+      "01a2b10b-5f5f-746c-a358-a28c503e6342",
+      "01a2b10b-513c-742d-bd54-f6a588730323"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b10b-513c/child__01a2b10b-5f5f-746c-a358-a28c503e6342__api_conversation_history.json": "21294cd98d6e89066b86b33f844c78c4498eabfa46e00f83b0012a9e30160cc0",
+      "gpt-6-luna__2026-12-26__completed__01a2b10b-513c/child__01a2b10b-5f5f-746c-a358-a28c503e6342__ui_messages.json": "3297b830ca4c4ad76e79f8a0cc7ff86996bc4a72ef87997b75b893340f6a6950",
+      "gpt-6-luna__2026-12-26__completed__01a2b10b-513c/child__01a2b10b-5f5f-746c-a358-a28c503e6342__history_item.json": "2358d9eef3d6ab023644a8b85241bd2e851bcd371b473f62b53ccbbc23885e03"
+    }
+  },
+  "01a2b25a-dada-70ad-b89b-aa9e4eaf2a99": {
+    "chain": [
+      "01a2b25a-dada-70ad-b89b-aa9e4eaf2a99"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__completed__01a2b25a-dada/root__01a2b25a-dada-70ad-b89b-aa9e4eaf2a99__api_conversation_history.json": "eb0194c74a47f9347a870d8fc92c8ec077bf3aae372d068a97c6907d03cce4b9",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b25a-dada/root__01a2b25a-dada-70ad-b89b-aa9e4eaf2a99__ui_messages.json": "af933f6abf76cb8ce9c3d7a00f02185014ff7ab6f8a50a535769f7ab965d5296",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b25a-dada/root__01a2b25a-dada-70ad-b89b-aa9e4eaf2a99__history_item.json": "673f79152f07b3083f5e856f3a44fe12a359d522f0f16a895936234dd167bb81"
+    }
+  },
+  "01a2b25b-10a4-716c-a54f-e82c44cbb93d": {
+    "chain": [
+      "01a2b25b-10a4-716c-a54f-e82c44cbb93d",
+      "01a2b25a-dada-70ad-b89b-aa9e4eaf2a99"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-5.6-luna__2026-12-26__completed__01a2b25a-dada/child__01a2b25b-10a4-716c-a54f-e82c44cbb93d__api_conversation_history.json": "3e4633b95e3a46ead89fae8a8f249ba7244562e54865e95bb90bff237844006b",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b25a-dada/child__01a2b25b-10a4-716c-a54f-e82c44cbb93d__ui_messages.json": "0f657002efe336bb3169bdba596c689aef3675e9399c999ec6f7fb72f089869e",
+      "gpt-5.6-luna__2026-12-26__completed__01a2b25a-dada/child__01a2b25b-10a4-716c-a54f-e82c44cbb93d__history_item.json": "4bc84a65eb83ac629b306a07acf9c445d45442775327b2e6be5cf26501e3a714"
+    }
+  },
+  "01a2944a-14be-70e4-86f7-f905f017fc04": {
+    "chain": [
+      "01a2944a-14be-70e4-86f7-f905f017fc04"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a2944a-14be/root__01a2944a-14be-70e4-86f7-f905f017fc04__api_conversation_history.json": "a095361f3a0af22e21abd2d9f65c83481cd2cc5004d927baa6e6bd7988bfa0bd",
+      "gpt-6-luna__2026-12-20__completed__01a2944a-14be/root__01a2944a-14be-70e4-86f7-f905f017fc04__ui_messages.json": "c167b3873fd0d26d71f57e4c9b5f9ef01f8d0f29b020dc0248d14b28b938b127",
+      "gpt-6-luna__2026-12-20__completed__01a2944a-14be/root__01a2944a-14be-70e4-86f7-f905f017fc04__history_item.json": "1e6cdc4a56fa7b98dc2a65c3b4f9a7f7e061d3f113f7d48d010e50eed0e5ae67"
+    }
+  },
+  "01a2944a-30d3-7086-aefd-834f8559fc83": {
+    "chain": [
+      "01a2944a-30d3-7086-aefd-834f8559fc83",
+      "01a2944a-14be-70e4-86f7-f905f017fc04"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [
+      "childIds",
+      "completedByChildId",
+      "new_task:completed",
+      "parentTaskId"
+    ],
+    "files": {
+      "gpt-6-luna__2026-12-20__completed__01a2944a-14be/child__01a2944a-30d3-7086-aefd-834f8559fc83__api_conversation_history.json": "c38a017525ceb876a220e46c61c362b260fcb52fa93500c0b304fde28be3c448",
+      "gpt-6-luna__2026-12-20__completed__01a2944a-14be/child__01a2944a-30d3-7086-aefd-834f8559fc83__ui_messages.json": "0d607f02f11c137fa4a03a46f61c40c1aabebd5a9b0091a2b3f5ace88c2c216f",
+      "gpt-6-luna__2026-12-20__completed__01a2944a-14be/child__01a2944a-30d3-7086-aefd-834f8559fc83__history_item.json": "5098391cc09dc5c2a65c96360060c2b8d23f64492ac39707ff488474532328b3"
+    }
+  },
+  "01a2b134-c765-7698-b5e6-f961c8364b54": {
+    "chain": [
+      "01a2b134-c765-7698-b5e6-f961c8364b54"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b134-c765/root__01a2b134-c765-7698-b5e6-f961c8364b54__task_metadata.json": "0b13610811154544ff8948900334d8dd491782e13c5c07feedcbcb9af7810014",
+      "gpt-6-luna__2026-12-26__completed__01a2b134-c765/root__01a2b134-c765-7698-b5e6-f961c8364b54__api_conversation_history.json": "c207a4cb213dcbfa64c633569c75b6fb13cd407e844ee68b308b1e001fe8c15f",
+      "gpt-6-luna__2026-12-26__completed__01a2b134-c765/root__01a2b134-c765-7698-b5e6-f961c8364b54__ui_messages.json": "5e384ca925597c78ad694dc01c79dcba75e7b5fc1ec9851a0b77577cf72e381b",
+      "gpt-6-luna__2026-12-26__completed__01a2b134-c765/root__01a2b134-c765-7698-b5e6-f961c8364b54__history_item.json": "1a55a3b4dab800e1b85a32faad80dc5178dcd32e25d9d9d742e8180018440598"
+    }
+  },
+  "01a2b100-e046-7668-940f-34a5afc7b2a1": {
+    "chain": [
+      "01a2b100-e046-7668-940f-34a5afc7b2a1"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b100-e046/root__01a2b100-e046-7668-940f-34a5afc7b2a1__api_conversation_history.json": "cae0a555e276d1d61495a5164b8479c0ebd4d72f1f7ace28e1d9876be377169f",
+      "gpt-6-luna__2026-12-26__completed__01a2b100-e046/root__01a2b100-e046-7668-940f-34a5afc7b2a1__ui_messages.json": "a7f52191478ecb7998a3598fa3f1d660a1627e08eba24d5eb875451da4c35506",
+      "gpt-6-luna__2026-12-26__completed__01a2b100-e046/root__01a2b100-e046-7668-940f-34a5afc7b2a1__history_item.json": "86ff04d7f83bdabe2d9b55b1ae3e348e3d6144600cc5185cab623e31f41c7b23"
+    }
+  },
+  "01a2b10a-d0ed-7512-b020-a64ef7a1cd3e": {
+    "chain": [
+      "01a2b10a-d0ed-7512-b020-a64ef7a1cd3e"
+    ],
+    "models": [
+      "gpt-6-luna"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-luna__2026-12-26__completed__01a2b10a-d0ed/root__01a2b10a-d0ed-7512-b020-a64ef7a1cd3e__api_conversation_history.json": "bd314206357c0dfd96ff69c4cf80766a319a427dbd6c41e12355e5820d71062f",
+      "gpt-6-luna__2026-12-26__completed__01a2b10a-d0ed/root__01a2b10a-d0ed-7512-b020-a64ef7a1cd3e__ui_messages.json": "9e591343b32ab60597c3248e77e1a50283793f39b1c45d3190c69ee7f7472b04",
+      "gpt-6-luna__2026-12-26__completed__01a2b10a-d0ed/root__01a2b10a-d0ed-7512-b020-a64ef7a1cd3e__history_item.json": "2fad9c63a749a5cb69e33553cb04fb3821b1879ae2fdb6e316727b1d124cd99a"
+    }
+  },
+  "01a2b15a-8eb9-722f-89bd-970c107c5a13": {
+    "chain": [
+      "01a2b15a-8eb9-722f-89bd-970c107c5a13"
+    ],
+    "models": [
+      "gpt-6-astra"
+    ],
+    "evidence": [],
+    "files": {
+      "gpt-6-astra__2026-12-26__unknown__01a2b15a-8eb9/root__01a2b15a-8eb9-722f-89bd-970c107c5a13__api_conversation_history.json": "2b5d5ca0ae4d91508225e5c17c16a63c402cb3fce1c3921737b2d69a4e54261b",
+      "gpt-6-astra__2026-12-26__unknown__01a2b15a-8eb9/root__01a2b15a-8eb9-722f-89bd-970c107c5a13__ui_messages.json": "3ae84af48facad2b909186c5f6176b01662367f1c7bffe146cf581e05be1680b",
+      "gpt-6-astra__2026-12-26__unknown__01a2b15a-8eb9/root__01a2b15a-8eb9-722f-89bd-970c107c5a13__history_item.json": "093f4067759fd5eab1c47153481f34e4768f5b0623d68fb96da006e0d9428c9e"
+    }
+  }
+}
